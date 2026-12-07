@@ -1,10 +1,11 @@
 ---
+import { mediaLabels } from '../i18n/navigation-labels';
 import { getI18n } from '../i18n/ui';
 const { lang, messages } = getI18n(Astro.url);
 const b = messages.breadcrumb;
 ---
 
-<nav class="breadcrumbs" aria-label="Breadcrumb">
+<nav class="breadcrumbs" aria-label={mediaLabels[lang].breadcrumb}>
   <div class="max-w-6xl mx-auto px-4">
     <ol class="breadcrumb-list" itemscope itemtype="https://schema.org/BreadcrumbList">
       <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
