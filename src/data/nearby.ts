@@ -30,6 +30,8 @@ interface Attraction {
   transport?: Localized;
   tip?: Localized;
   photoTip?: Localized;
+  mapPoints?: { name: Localized; query: string; area: string }[];
+  extraLinks?: { name: Localized; url: string }[];
 }
 
 export const nearbyPlaces: Attraction[] = entries;
