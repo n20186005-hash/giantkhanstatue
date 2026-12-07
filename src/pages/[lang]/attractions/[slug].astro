@@ -3,6 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import NearbyAttractions from '../../../components/NearbyAttractions.astro';
 import { languagesList } from '../../../i18n/ui';
 import { attractionGroups, attractionPath, guideUrl, localAttraction, mapFor, nearbyPlaces, visitKinds, type NearbyLanguage } from '../../../data/nearby';
+import { nearbyGuideLabels } from '../../../data/nearby-guide-labels';
 import { nearbyUi } from '../../../data/nearby-ui';
 
 export function getStaticPaths() {
@@ -16,6 +17,8 @@ const lang = Astro.params.lang as NearbyLanguage;
 const { place } = Astro.props as { place: (typeof nearbyPlaces)[number] };
 const ui = nearbyUi[lang];
 const title = place.names[lang];
+const labels = nearbyGuideLabels[lang];
+const mapLabel = `${labels.navigate} · ${title}`;
 const story = place.stories[lang];
 const group = attractionGroups.indexOf(place.group);
 const kind = visitKinds.indexOf(place.kind);
@@ -26,18 +29,18 @@ const image = imagePath && new URL(imagePath, Astro.site).href;
 const map = mapFor(place.names.mn, place.mapArea);
 const mapPoints = place.mapPoints?.map((point) => ({ name: point.name[lang], url: mapFor(point.query, point.area) }));
 const suggestedTime = place.duration[lang];
-const hours = place.hours?.[lang] ?? ui.access;
+const hours = place.hours?.[lang];
 const admission = place.fee?.[lang] ?? ui.cost[kind];
-const transport = place.transport?.[lang] ?? ui.travel[group];
+const transport = place.transport?.[lang] ?? place.arrival[lang];
 const source = place.source ?? (place.page ? `${guideUrl}#page=${place.page}` : guideUrl);
 const facts = [
   [ui.local, place.names.mn],
   [ui.area, place.area?.[lang] ?? ui.areas[group]],
   [ui.time, suggestedTime],
 ];
-const steps = place.route?.[lang] ?? [ui.steps[0], story, ui.steps[2]];
-const answers = [transport, place.tip?.[lang] ?? ui.guidance[kind], admission, place.route ? steps[0] : steps[1], ui.stay[group]];
-const faqs = ui.questions.map((question, index) => ({ question, answer: answers[index] }));
+const steps = place.route?.[lang] ?? [place.arrival[lang], story, ui.steps[2]];
+const answers = [transport, place.heritage[lang], admission, steps[0], place.viewpoint[lang]];
+const faqs = labels.practical.map((question, index) => ({ question, answer: answers[index] }));
 const placeLd = {
   '@context': 'https://schema.org',
   '@type': 'TouristAttraction',
@@ -47,7 +50,7 @@ const placeLd = {
   inLanguage: lang,
   url,
   image,
-  hasMap: map,
+  hasMap: mapPoints?.map((point) => point.url) ?? map,
   address: { '@type': 'PostalAddress', addressLocality: place.mapArea, addressCountry: 'MN' },
 };
 ---
@@ -57,22 +60,26 @@ const placeLd = {
     <header class="space-y-4">
       <p><a class="underline" href={`/${lang}#nearby`}>{ui.nearby}</a> · {ui.groups[group]}</p>
       <h1 class="font-display text-4xl font-bold">{title}</h1>
-      <p class="text-lg">{story}</p>
+      <p class="text-lg">{ui.time} · {suggestedTime}</p>
       <p class="flex flex-wrap gap-x-5 gap-y-2">
-        {mapPoints ? mapPoints.map((point) => <a class="underline underline-offset-4" href={point.url}>{point.name}</a>) : <a class="underline underline-offset-4" href={map}>{ui.map}</a>}
-        {place.hours && <a class="underline underline-offset-4" href="#hours">{ui.hours}</a>}
+        {mapPoints ? mapPoints.map((point) => <a class="underline underline-offset-4" href={point.url}>{point.name}</a>) : <a class="underline underline-offset-4" href={map}>{mapLabel}</a>}
+        {hours && <a class="underline underline-offset-4" href="#hours">{hours}</a>}
       </p>
-      {imagePath && <figure><img src={imagePath} alt={title} width={place.width} height={place.height} decoding="async" class="w-full h-auto rounded-xl" /><figcaption class="mt-2 text-sm">{title} · <a class="underline" href={place.photo}>{ui.sources}</a></figcaption></figure>}
+      {imagePath && <figure><img src={imagePath} alt={title} width={place.width} height={place.height} decoding="async" class="w-full h-auto rounded-xl" /><figcaption class="mt-2 text-sm">{title} · <a class="underline" href={place.photo}>{labels.image}</a></figcaption></figure>}
     </header>
-    <section class="space-y-3">
-      <h2 class="text-2xl font-semibold">{ui.management}</h2>
+    <section class="space-y-3 rounded-xl border p-5" style="border-color:var(--border-color);background:var(--card-bg)">
+      <h2 class="text-2xl font-semibold">{labels.about} · {title}</h2>
       {place.manager && <p>{place.manager[lang]}</p>}
-      <a class="underline" href={place.managerSource ?? source}>{ui.sources}</a>
-      {place.managerSource && <p><a class="underline" href={source}>{ui.sources}</a></p>}
+      <p>{place.heritage[lang]}</p>
+      <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+        {place.managerSource && place.managerSource !== source && <li><a class="underline" href={place.managerSource}>{labels.manager}</a></li>}
+        <li><a class="underline" href={source}>{labels.published}</a></li>
+      </ul>
     </section>
     <section class="space-y-3">
       <h2 class="text-2xl font-semibold">{ui.plan}</h2>
-      <p>{place.tip?.[lang] ?? ui.guidance[kind]} {ui.time} · {suggestedTime}</p>
+      <p>{place.tip?.[lang] ?? ui.guidance[kind]}</p>
+      <p>{ui.time} · {suggestedTime}</p>
     </section>
     <section class="space-y-3">
       <h2 class="text-2xl font-semibold">{ui.facts}</h2>
@@ -80,17 +87,30 @@ const placeLd = {
         {facts.map(([key, value], index) => <div class="grid gap-1 py-3 sm:grid-cols-[1fr_2fr]"><dt class="font-medium">{key}</dt><dd lang={index === 0 ? 'mn' : undefined}>{value}</dd></div>)}
       </dl>
     </section>
-    <section id="hours" class="space-y-3 scroll-mt-24"><h2 class="text-2xl font-semibold">{ui.hours}</h2><p>{hours}</p></section>
+    <section id="hours" class="space-y-3 scroll-mt-24">
+      <h2 class="text-2xl font-semibold">{ui.hours}</h2>
+      {hours ? <p>{hours}</p> : <p>{ui.access} <a class="underline" href={source}>{labels.published}</a></p>}
+    </section>
     <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.admission}</h2><p>{admission}</p></section>
     <section class="space-y-3">
       <h2 class="text-2xl font-semibold">{ui.transport}</h2>
       <p>{transport}</p>
       {place.extraLinks?.map((link) => <p><a class="underline" href={link.url}>{link.name[lang]}</a></p>)}
     </section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{labels.highlights}</h2><p>{story}</p></section>
     <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.route}</h2><ol class="list-decimal pl-6 space-y-2">{steps.map((step) => <li>{step}</li>)}</ol></section>
-    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.photo}</h2><p>{place.photoTip?.[lang] ?? ui.courtesy[kind]}</p></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{labels.etiquette}</h2><p>{ui.courtesy[kind]}</p></section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{labels.photo}</h2>
+      <p>{place.viewpoint[lang]}</p>
+      {place.photoTip && <p>{place.photoTip[lang]}</p>}
+      {place.extraPhotos?.map((photo) => <figure>
+        <img src={`/gallery/nearby/${photo.file}`} alt={photo.caption[lang]} width={photo.width} height={photo.height} loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+        <figcaption class="mt-2 text-sm">{photo.caption[lang]} · <a class="underline" href={photo.source}>{labels.image}</a></figcaption>
+      </figure>)}
+    </section>
     <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.lodging}</h2><p>{ui.stay[group]}</p></section>
-    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.reviews}</h2><a class="underline" href={map}>{ui.map}</a></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.reviews}</h2><a class="underline" href={map}>{labels.reviews}</a></section>
     <section class="space-y-4"><h2 class="text-2xl font-semibold">{ui.faq}</h2>
       {faqs.map(({ question, answer }) => <div><h3 class="font-semibold">{question}</h3><p>{answer}</p></div>)}
     </section>
@@ -99,7 +119,7 @@ const placeLd = {
       <p><span lang="mn">{place.names.mn}</span> · {place.area?.[lang] ?? ui.areas[group]}</p>
       {mapPoints
         ? <ul class="space-y-2">{mapPoints.map((point) => <li><a class="underline" href={point.url}>{point.name}</a></li>)}</ul>
-        : <a class="underline" href={map}>{ui.map}</a>}
+        : <a class="underline" href={map}>{mapLabel}</a>}
     </section>
   </article>
   <NearbyAttractions lang={lang} current={place.slug} />

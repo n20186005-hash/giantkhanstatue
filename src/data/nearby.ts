@@ -14,6 +14,10 @@ interface Attraction {
   kind: string;
   names: Localized;
   stories: Localized;
+  heritage: Localized;
+  arrival: Localized;
+  viewpoint: Localized;
+  extraPhotos?: { file: string; source: string; width: number; height: number; caption: Localized }[];
   mapArea: string;
   duration: Localized;
   page?: number;
