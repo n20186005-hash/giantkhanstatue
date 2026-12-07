@@ -1,4 +1,5 @@
 ---
+import { navigationLabels } from '../i18n/navigation-labels';
 import { nearbyUi } from '../data/nearby-ui';
 import type { NearbyLanguage } from '../data/nearby';
 import { getI18n } from '../i18n/ui';
@@ -17,7 +18,7 @@ const items = [
 ];
 ---
 
-<div class="section-nav" id="section-nav" aria-label="Section navigation">
+<div class="section-nav" id="section-nav" aria-label={navigationLabels[lang].sections}>
   <div class="max-w-6xl mx-auto px-4 flex items-center h-full overflow-x-auto no-scrollbar gap-5">
     {items.map((it) => (
       <a href={`/${lang}${it.href}`} class="section-nav-link">{it.label}</a>

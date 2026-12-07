@@ -2,93 +2,113 @@
 import NearbyAttractions from '../../../components/NearbyAttractions.astro';
 import { mapFor } from '../../../data/nearby';
 import { nearbyUi } from '../../../data/nearby-ui';
+import { nearbyGuideLabels } from '../../../data/nearby-guide-labels';
+import { visitLabels } from '../../../data/visit-labels';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { languagesList } from '../../../i18n/ui';
 import content from '../../../data/tonyukuk.json';
+import visitContent from '../../../data/tonyukuk-visit.json';
 
 export function getStaticPaths() {
   return languagesList.map((lang) => ({ params: { lang } }));
 }
+
 const lang = Astro.params.lang as keyof typeof content;
 const page = content[lang];
+const guide = visitContent[lang];
 const ui = nearbyUi[lang];
+const labels = nearbyGuideLabels[lang];
+const visit = visitLabels[lang];
 const localName = 'Тоньюкукийн бичээс';
-const map = mapFor(localName, 'Erdene, Töv');
+const map = mapFor(localName, 'Bayantsogt, Erdene, Töv');
 const area = {
-  zh: '中央省额尔德尼苏木', en: 'Erdene soum, Töv', ja: 'トゥブ県エルデネ郡',
-  ko: '투브주 에르데네 솜', mn: 'Төв аймаг, Эрдэнэ сум', ru: 'Сомон Эрдэнэ, аймак Тув',
-}[lang];
-const accessByCar = {
-  zh: '从雕像出发可安排包车往返。把下方的遗址定位发给司机，驶离主路前查看当天通行公告。',
-  en: 'Arrange a return ride from the statue. Give your driver the site location below and check the day’s access notices before leaving the main road.',
-  ja: '騎馬像から往復の車を手配し、下の遺跡位置を運転手に伝えてください。幹線道路を離れる前に当日の通行案内を確認しましょう。',
-  ko: '기마상에서 왕복 차량을 정하고 아래의 유적 위치를 기사에게 보내세요. 큰길을 벗어나기 전에 당일 통행 안내를 확인하세요.',
-  mn: 'Морьт хөшөөнөөс хоёр талын унаа тохирч, доорх дурсгалын байршлыг жолоочдоо өгнө. Гол замаас салахын өмнө тухайн өдрийн замын мэдээг шалгаарай.',
-  ru: 'Договоритесь о поездке от статуи в обе стороны. Передайте водителю точку памятника и до съезда с основной дороги проверьте сообщения о проезде.',
-}[lang];
-const heritageListing = {
-  zh: '蒙古国家文化遗产中心收录了这处碑刻遗址。到访前可同时查阅文化遗产条目和纳来哈区发布的遗址位置。',
-  en: 'The National Center for Cultural Heritage lists the inscription site. Its record and the location information published by Nalaikh District are linked below.',
-  ja: 'モンゴルの国立文化遺産センターが碑文遺跡を登録しています。下の文化遺産記録とナライフ地区が公開した位置情報を参照できます。',
-  ko: '몽골 국립문화유산센터가 비문 유적을 목록에 올렸습니다. 아래에서 문화유산 기록과 날라이흐구가 공개한 위치를 확인할 수 있습니다.',
-  mn: 'Соёлын өвийн үндэсний төв бичээсийн дурсгалыг бүртгэсэн. Доороос бүртгэл болон Налайх дүүргийн нийтэлсэн байршлыг харна уу.',
-  ru: 'Национальный центр культурного наследия включил памятник в реестр. Ниже размещены запись реестра и сведения о местоположении от района Налайх.',
+  zh: '中央省额尔德尼苏木，巴彦楚格特山西北',
+  en: 'Northwest of Mount Bayantsogt, Erdene soum, Töv',
+  ja: 'トゥブ県エルデネ郡、バヤンツォグト山の北西',
+  ko: '투브주 에르데네 솜, 바양촉트산 북서쪽',
+  mn: 'Төв аймаг, Эрдэнэ сум, Баянцогт уулын баруун хойно',
+  ru: 'К северо-западу от горы Баянцогт, сомон Эрдэнэ, аймак Тув',
 }[lang];
 const path = '/attractions/tonyukuk';
-const url = `https://giantkhanstatue.com/${lang}${path}/`;
-const image = 'https://giantkhanstatue.com/gallery/tonyukuk-2015.jpg';
-const labels = {
-  zh: ['2015年遗址照片，非当前开放或道路状况的证明。', '官方遗址位置', '返回成吉思汗雕像', '资料来源'],
-  en: ['The site in 2015; this image does not establish current access or road conditions.', 'Official site location', 'Back to the Chinggis Khaan Statue', 'Sources'],
-  ja: ['2015年の遺跡。現在の公開や道路状況を示すものではありません。', '遺跡の公式位置', '騎馬像に戻る', '出典'],
-  ko: ['2015년 유적 사진. 현재 개방이나 도로 상황을 보여주지는 않습니다.', '공식 유적 위치', '기마상으로 돌아가기', '자료 출처'],
-  mn: ['2015 оны дурсгалын зураг; одоогийн нэвтрэх болон замын нөхцөлийг батлахгүй.', 'Дурсгалын албан ёсны байршил', 'Морьт хөшөө рүү буцах', 'Эх сурвалж'],
-  ru: ['Памятник в 2015 году; снимок не подтверждает нынешний доступ или состояние дороги.', 'Официальное местоположение памятника', 'К статуе Чингисхана', 'Источники'],
-}[lang];
-const placeLd = {'@context':'https://schema.org','@type':'TouristAttraction',name:page.title,description:page.intro,url,image,hasMap:map,address:{"@type":"PostalAddress",addressLocality:"Erdene, Töv",addressCountry:"MN"}};
-const faqLd = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:page.faqs.map(({q,a})=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
-// Draft contains a single reviewed link; do not interpolate arbitrary HTML.
+const url = new URL(`/${lang}${path}/`, Astro.site).href;
+const photoPath = '/gallery/tonyukuk-2015.jpg';
+const image = new URL(photoPath, Astro.site).href;
+const registry = 'https://ncch.gov.mn/Immovable/28';
 const geoLink = 'https://nad.ub.gov.mn/n/825';
-const locationNotes = {
-  zh: '遗址位于中央省 Erdene 苏木。此位置标注并非已确认的入口，出发前请核对通行条件。',
-  en: 'The site is in Erdene soum, Töv province. This location marker is not a confirmed entrance; check access before setting out.',
-  ja: '遺跡はトゥブ県エルデネ郡にあります。この位置表示は確認済みの入口ではありません。出発前にアクセスを確認してください。',
-  ko: '유적은 토브주 에르덴 솜에 있습니다. 이 위치 표시는 확인된 입구가 아니므로 출발 전에 출입 조건을 확인하세요.',
-  mn: 'Дурсгал Төв аймгийн Эрдэнэ суманд оршино. Энэ байршлын тэмдэг нь баталгаажсан орц биш тул явахаасаа өмнө нэвтрэх нөхцөлийг лавлаарай.',
-  ru: 'Памятник находится в сомоне Эрдэнэ аймака Тув. Эта отметка не является подтверждённым входом; перед поездкой уточните условия доступа.',
-}[lang];
 const officialLocation = 'https://what3words.com/ачит.алзахгүй.алхав';
-const planParts = page.plan.split(/\[([^\]]+)\]\(https:\/\/nad\.ub\.gov\.mn\/n\/825\)/);
+const [before, linkText, after] = page.plan.split(/\[([^\]]+)\]\(https:\/\/nad\.ub\.gov\.mn\/n\/825\)/);
+const faqs = [
+  ...page.faqs,
+  { q: labels.practical[4], a: guide.photo },
+  { q: ui.lodging, a: guide.lodging },
+];
+const facts = [
+  [ui.local, localName],
+  [visit.kind, visit.types[1]],
+  [ui.area, area],
+  [visit.contact, guide.registry],
+];
+const placeLd = { '@context': 'https://schema.org', '@type': 'TouristAttraction', name: page.title, alternateName: localName, description: page.intro, inLanguage: lang, url, image, hasMap: map, address: { '@type': 'PostalAddress', addressLocality: 'Erdene, Töv', addressCountry: 'MN' } };
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
 ---
 <BaseLayout title={page.title} description={page.intro} path={path} place={{name:page.title,image}}>
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(placeLd)}></script>
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(faqLd)}></script>
-  <article class="max-w-4xl mx-auto px-4 space-y-10" style="color:var(--text-primary);padding-block:3rem">
-    <p><a href={`/${lang}`} class="underline">{labels[2]}</a></p>
-    <h1 class="font-display text-4xl font-bold">{page.title}</h1>
-    <p class="text-lg leading-relaxed">{page.intro}</p>
-    <figure>
-      <img src="/gallery/tonyukuk-2015.jpg" alt={labels[0]} width="5472" height="3648" loading="eager" class="w-full rounded-xl" />
-      <figcaption class="text-sm mt-2">{labels[0]} <a class="underline" href="https://commons.wikimedia.org/wiki/File:Bilge_Tonyukuk_-_Orkhon_Inscriptions.jpeg">Vezirtonyukuk / Wikimedia Commons</a> · <a class="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
-    </figure>
-    <section class="space-y-4">
-      <h2 class="text-2xl font-semibold">{ui.management}</h2>
-      <p>{heritageListing}</p>
-      <a class="underline" href="https://ncch.gov.mn/Immovable/28">{ui.sources}</a>
+  <article class="max-w-4xl mx-auto px-4 py-10 space-y-9 leading-relaxed" style="color:var(--text-primary)">
+    <header class="space-y-4">
+      <p><a href={`/${lang}#nearby`} class="underline">{ui.nearby}</a></p>
+      <h1 class="font-display text-4xl font-bold">{page.title}</h1>
+      <p class="text-lg">{guide.tagline}</p>
+      <p class="flex flex-wrap gap-x-5 gap-y-2">
+        <a class="underline" href={map}>{labels.navigate} · {page.title}</a>
+        <a class="underline" href="#hours">{ui.hours}</a>
+        <a class="underline" href="#reviews">{labels.reviews}</a>
+      </p>
+      <figure>
+        <img src={photoPath} alt={guide.caption} width="5472" height="3648" loading="eager" class="w-full rounded-xl" />
+        <figcaption class="text-sm mt-2">{guide.caption} · <a class="underline" href="https://commons.wikimedia.org/wiki/File:Bilge_Tonyukuk_-_Orkhon_Inscriptions.jpeg">Vezirtonyukuk / Wikimedia Commons</a> · <a class="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+      </figure>
+    </header>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{visit.intro}</h2><p>{page.intro}</p></section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{page.planHeading}</h2>
+      <p>{before}<a class="underline" href={geoLink}>{linkText}</a>{after}</p>
     </section>
-    <section class="space-y-4">
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{labels.highlights}</h2><p>{guide.tagline} · {area}</p></section>
+    <section class="space-y-3 rounded-xl border p-5" style="border-color:var(--border-color);background:var(--card-bg)">
+      <h2 class="text-2xl font-semibold">{labels.about} · {page.title}</h2>
+      <p>{guide.about}</p>
+      <a class="underline" href={registry}>{guide.registry}</a>
+    </section>
+    <section class="space-y-3">
       <h2 class="text-2xl font-semibold">{ui.facts}</h2>
       <dl class="divide-y rounded-xl border px-4" style="border-color:var(--border-color);background:var(--card-bg)">
-        <div class="grid gap-1 py-3 sm:grid-cols-[1fr_2fr]"><dt>{ui.local}</dt><dd lang="mn">{localName}</dd></div>
-        <div class="grid gap-1 py-3 sm:grid-cols-[1fr_2fr]"><dt>{ui.area}</dt><dd>{area}</dd></div>
+        {facts.map(([key,value],i) => <div class="grid gap-1 py-3 sm:grid-cols-[1fr_2fr]"><dt class="font-medium">{key}</dt><dd lang={i === 0 ? 'mn' : undefined}>{value}</dd></div>)}
       </dl>
     </section>
-    <section class="space-y-4"><h2 class="text-2xl font-semibold">{ui.transport}</h2><p>{accessByCar}</p></section>
-    <section class="space-y-4"><h2 class="text-2xl font-semibold">{ui.reviews}</h2><a class="underline" href={map}>{ui.map}</a></section>
-    <section class="space-y-4"><h2 class="text-2xl font-semibold">{page.viewHeading}</h2><p class="leading-relaxed">{page.view}</p></section>
-    <section class="space-y-4"><h2 class="text-2xl font-semibold">{page.planHeading}</h2><p class="leading-relaxed">{planParts[0]}<a class="underline" href={geoLink}>{planParts[1]}</a>{planParts[2]}</p><p>{locationNotes}</p><a class="underline" href={officialLocation}>{labels[1]}</a> · <a class="underline" href="https://ncch.gov.mn/Immovable/28">National Center for Cultural Heritage</a></section>
-    <section class="space-y-5"><h2 class="text-2xl font-semibold">{page.faqHeading}</h2>{page.faqs.map(({q,a})=><div><h3 class="font-semibold">{q}</h3><p>{a}</p></div>)}</section>
-    <section><h2 class="text-2xl font-semibold">{labels[3]}</h2><ul style="list-style-type:disc;padding-left:1.5rem"><li><a class="underline" href={geoLink}>Nalaikh District</a></li><li><a class="underline" href="https://www.turkicatlas.org/sources/tonyukuk-inscription/">Turkic Atlas</a></li><li><a class="underline" href="https://tika.gov.tr/en/detail-the_inscriptions_that_shed_light_on_turkish_history_will_be_preserved_in_a_museum_building_in_mongolia/">TİKA (2022)</a></li></ul></section>
+    <section id="hours" class="space-y-3 scroll-mt-24"><h2 class="text-2xl font-semibold">{ui.hours}</h2><p>{guide.hours}</p><a class="underline" href={geoLink}>{guide.district}</a></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.admission}</h2><p>{guide.fee}</p></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.transport}</h2><p>{guide.approach}</p></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{visit.discovery}</h2><p>{page.view}</p></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.route}</h2><ol class="list-decimal pl-6 space-y-2">{guide.route.map(step => <li>{step}</li>)}</ol></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{labels.etiquette}</h2><p>{ui.courtesy[1]}</p></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{labels.photo}</h2><p>{guide.photo}</p></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.lodging}</h2><p>{guide.lodging}</p></section>
+    <section id="reviews" class="space-y-3 scroll-mt-24"><h2 class="text-2xl font-semibold">{ui.reviews}</h2><a class="underline" href={map}>{labels.reviews}</a></section>
+    <section class="space-y-4"><h2 class="text-2xl font-semibold">{page.faqHeading}</h2>{faqs.map(({q,a}) => <div><h3 class="font-semibold">{q}</h3><p>{a}</p></div>)}</section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{ui.mapTitle}</h2>
+      <p><span lang="mn">{localName}</span> · {area}</p>
+      <ul class="space-y-2">
+        <li><a class="underline" href={map}>{labels.navigate} · {page.title}</a></li>
+        <li><a class="underline" href={officialLocation}>{guide.registry} · what3words</a></li>
+      </ul>
+    </section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.sources}</h2><ul class="list-disc pl-6">
+      <li><a class="underline" href={geoLink}>{guide.district}</a></li>
+      <li><a class="underline" href="https://www.turkicatlas.org/sources/tonyukuk-inscription/">Turkic Atlas</a></li>
+      <li><a class="underline" href="https://tika.gov.tr/en/detail-the_inscriptions_that_shed_light_on_turkish_history_will_be_preserved_in_a_museum_building_in_mongolia/">TİKA (2022)</a></li>
+    </ul></section>
   </article>
   <NearbyAttractions lang={lang} current="tonyukuk" />
 </BaseLayout>

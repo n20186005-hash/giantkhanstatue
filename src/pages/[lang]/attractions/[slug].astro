@@ -4,6 +4,7 @@ import NearbyAttractions from '../../../components/NearbyAttractions.astro';
 import { languagesList } from '../../../i18n/ui';
 import { attractionGroups, attractionPath, guideUrl, localAttraction, mapFor, nearbyPlaces, visitKinds, type NearbyLanguage } from '../../../data/nearby';
 import { nearbyGuideLabels } from '../../../data/nearby-guide-labels';
+import { dayPair, visitLabels } from '../../../data/visit-labels';
 import { nearbyUi } from '../../../data/nearby-ui';
 
 export function getStaticPaths() {
@@ -18,6 +19,8 @@ const { place } = Astro.props as { place: (typeof nearbyPlaces)[number] };
 const ui = nearbyUi[lang];
 const title = place.names[lang];
 const labels = nearbyGuideLabels[lang];
+const visit = visitLabels[lang];
+const paired = nearbyPlaces.find((item) => item.slug === dayPair[place.slug]);
 const mapLabel = `${labels.navigate} · ${title}`;
 const story = place.stories[lang];
 const group = attractionGroups.indexOf(place.group);
@@ -30,13 +33,19 @@ const map = mapFor(place.names.mn, place.mapArea);
 const mapPoints = place.mapPoints?.map((point) => ({ name: point.name[lang], url: mapFor(point.query, point.area) }));
 const suggestedTime = place.duration[lang];
 const hours = place.hours?.[lang];
+const arrivalTime = hours ?? ui.guidance[kind];
+const rating = place.rating;
+const ratingText = rating && `${rating.score.toFixed(1)} / 5 (${rating.count.toLocaleString(lang)})`;
 const admission = place.fee?.[lang] ?? ui.cost[kind];
 const transport = place.transport?.[lang] ?? place.arrival[lang];
 const source = place.source ?? (place.page ? `${guideUrl}#page=${place.page}` : guideUrl);
 const facts = [
   [ui.local, place.names.mn],
+  [visit.kind, visit.types[kind]],
   [ui.area, place.area?.[lang] ?? ui.areas[group]],
   [ui.time, suggestedTime],
+  [ui.hours, arrivalTime],
+  [ui.admission, admission],
 ];
 const steps = place.route?.[lang] ?? [place.arrival[lang], story, ui.steps[2]];
 const answers = [transport, place.heritage[lang], admission, steps[0], place.viewpoint[lang]];
@@ -60,21 +69,17 @@ const placeLd = {
     <header class="space-y-4">
       <p><a class="underline" href={`/${lang}#nearby`}>{ui.nearby}</a> · {ui.groups[group]}</p>
       <h1 class="font-display text-4xl font-bold">{title}</h1>
-      <p class="text-lg">{ui.time} · {suggestedTime}</p>
+      <p class="text-lg">{steps[1]} · {suggestedTime}</p>
       <p class="flex flex-wrap gap-x-5 gap-y-2">
         {mapPoints ? mapPoints.map((point) => <a class="underline underline-offset-4" href={point.url}>{point.name}</a>) : <a class="underline underline-offset-4" href={map}>{mapLabel}</a>}
-        {hours && <a class="underline underline-offset-4" href="#hours">{hours}</a>}
+        <a class="underline underline-offset-4" href="#hours">{ui.hours}</a>
+        <a class="underline underline-offset-4" href="#reviews">{ratingText ? `${visit.rating} · ${ratingText}` : labels.reviews}</a>
       </p>
       {imagePath && <figure><img src={imagePath} alt={title} width={place.width} height={place.height} decoding="async" class="w-full h-auto rounded-xl" /><figcaption class="mt-2 text-sm">{title} · <a class="underline" href={place.photo}>{labels.image}</a></figcaption></figure>}
     </header>
-    <section class="space-y-3 rounded-xl border p-5" style="border-color:var(--border-color);background:var(--card-bg)">
-      <h2 class="text-2xl font-semibold">{labels.about} · {title}</h2>
-      {place.manager && <p>{place.manager[lang]}</p>}
-      <p>{place.heritage[lang]}</p>
-      <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm">
-        {place.managerSource && place.managerSource !== source && <li><a class="underline" href={place.managerSource}>{labels.manager}</a></li>}
-        <li><a class="underline" href={source}>{labels.published}</a></li>
-      </ul>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{visit.intro}</h2>
+      <p>{story}</p>
     </section>
     <section class="space-y-3">
       <h2 class="text-2xl font-semibold">{ui.plan}</h2>
@@ -82,14 +87,31 @@ const placeLd = {
       <p>{ui.time} · {suggestedTime}</p>
     </section>
     <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{labels.highlights}</h2>
+      <p>{place.feature[lang]}</p>
+    </section>
+    <section class="space-y-3 rounded-xl border p-5" style="border-color:var(--border-color);background:var(--card-bg)">
+      <h2 class="text-2xl font-semibold">{labels.about} · {title}</h2>
+      {place.manager && <p>{place.manager[lang]}</p>}
+
+      <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+        {place.managerSource && place.managerSource !== source && <li><a class="underline" href={place.managerSource}>{labels.manager}</a></li>}
+        <li><a class="underline" href={source}>{labels.published}</a></li>
+      </ul>
+    </section>
+
+    <section class="space-y-3">
       <h2 class="text-2xl font-semibold">{ui.facts}</h2>
       <dl class="divide-y rounded-xl border px-4" style="border-color:var(--border-color);background:var(--card-bg)">
         {facts.map(([key, value], index) => <div class="grid gap-1 py-3 sm:grid-cols-[1fr_2fr]"><dt class="font-medium">{key}</dt><dd lang={index === 0 ? 'mn' : undefined}>{value}</dd></div>)}
+        {place.phone && <div class="grid gap-1 py-3 sm:grid-cols-[1fr_2fr]"><dt class="font-medium">{visit.contact}</dt><dd><a class="underline" href={`tel:${place.phone.replaceAll(' ', '')}`}>{place.phone}</a></dd></div>}
+        {ratingText && <div class="grid gap-1 py-3 sm:grid-cols-[1fr_2fr]"><dt class="font-medium">{visit.rating}</dt><dd><a class="underline" href="#reviews">{ratingText}</a></dd></div>}
       </dl>
     </section>
     <section id="hours" class="space-y-3 scroll-mt-24">
       <h2 class="text-2xl font-semibold">{ui.hours}</h2>
-      {hours ? <p>{hours}</p> : <p>{ui.access} <a class="underline" href={source}>{labels.published}</a></p>}
+      <p>{arrivalTime}</p>
+      <p><a class="underline" href={place.visitSource ?? source}>{visit.tariff}</a></p>
     </section>
     <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.admission}</h2><p>{admission}</p></section>
     <section class="space-y-3">
@@ -97,7 +119,7 @@ const placeLd = {
       <p>{transport}</p>
       {place.extraLinks?.map((link) => <p><a class="underline" href={link.url}>{link.name[lang]}</a></p>)}
     </section>
-    <section class="space-y-3"><h2 class="text-2xl font-semibold">{labels.highlights}</h2><p>{story}</p></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{visit.discovery}</h2><p>{place.heritage[lang]}</p></section>
     <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.route}</h2><ol class="list-decimal pl-6 space-y-2">{steps.map((step) => <li>{step}</li>)}</ol></section>
     <section class="space-y-3"><h2 class="text-2xl font-semibold">{labels.etiquette}</h2><p>{ui.courtesy[kind]}</p></section>
     <section class="space-y-3">
@@ -110,9 +132,16 @@ const placeLd = {
       </figure>)}
     </section>
     <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.lodging}</h2><p>{ui.stay[group]}</p></section>
-    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.reviews}</h2><a class="underline" href={map}>{labels.reviews}</a></section>
+    <section id="reviews" class="space-y-3 scroll-mt-24">
+      <h2 class="text-2xl font-semibold">{ui.reviews}</h2>
+      {rating && <p>{visit.rating} · {ratingText} · <a class="underline" href={rating.source}>{visit.ratingSource} {rating.checked}</a></p>}
+      <a class="underline" href={map}>{labels.reviews}</a>
+    </section>
     <section class="space-y-4"><h2 class="text-2xl font-semibold">{ui.faq}</h2>
       {faqs.map(({ question, answer }) => <div><h3 class="font-semibold">{question}</h3><p>{answer}</p></div>)}
+      <div><h3 class="font-semibold">{visit.hoursQ}</h3><p>{arrivalTime}</p></div>
+      <div><h3 class="font-semibold">{visit.timeQ}</h3><p>{suggestedTime}</p></div>
+      {paired && <div><h3 class="font-semibold">{visit.pairQ}</h3><p>{visit.pair} <a class="underline" href={localAttraction(lang, paired.slug)}>{paired.names[lang]}</a></p></div>}
     </section>
     <section class="space-y-3">
       <h2 class="text-2xl font-semibold">{ui.mapTitle}</h2>

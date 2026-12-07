@@ -15,6 +15,7 @@ interface Attraction {
   names: Localized;
   stories: Localized;
   heritage: Localized;
+  feature: Localized;
   arrival: Localized;
   viewpoint: Localized;
   extraPhotos?: { file: string; source: string; width: number; height: number; caption: Localized }[];
@@ -27,6 +28,9 @@ interface Attraction {
   manager?: Localized;
   managerSource?: string;
   hours?: Localized;
+  visitSource?: string;
+  phone?: string;
+  rating?: { score: number; count: number; checked: string; source: string };
   fee?: Localized;
   source?: string;
   area?: Localized;
