@@ -1,4 +1,6 @@
 ---
+import { nearbyUi } from '../data/nearby-ui';
+import type { NearbyLanguage } from '../data/nearby';
 import { getI18n } from '../i18n/ui';
 const { lang, messages } = getI18n(Astro.url);
 const n = messages.stickyNav;
@@ -11,6 +13,7 @@ const items = [
   { label: n.route, href: '#route' },
   { label: n.visit, href: '#visit' },
   { label: n.faq, href: '#faq' },
+  { label: nearbyUi[lang as NearbyLanguage].nearby, href: '#nearby' },
 ];
 ---
 

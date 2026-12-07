@@ -1,0 +1,47 @@
+import entries from './nearby-places.json';
+import { languagesList } from '../i18n/ui';
+
+export type NearbyLanguage = (typeof languagesList)[number];
+
+export const attractionGroups = ['east', 'outer', 'city'];
+export const visitKinds = ['outdoor', 'temple', 'camp', 'museum', 'public', 'show', 'shop'];
+export const guideUrl = 'https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf';
+type Localized<Value = string> = Record<NearbyLanguage, Value>;
+
+interface Attraction {
+  slug: string;
+  group: string;
+  kind: string;
+  names: Localized;
+  stories: Localized;
+  mapArea: string;
+  duration: Localized;
+  page?: number;
+  photo?: string;
+  width?: number;
+  height?: number;
+  manager?: Localized;
+  managerSource?: string;
+  hours?: Localized;
+  fee?: Localized;
+  source?: string;
+  area?: Localized;
+  route?: Localized<string[]>;
+  transport?: Localized;
+  tip?: Localized;
+  photoTip?: Localized;
+}
+
+export const nearbyPlaces: Attraction[] = entries;
+
+export function mapFor(name: string, area: string) {
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name}, ${area}, Mongolia`)}`;
+}
+
+export function attractionPath(slug: string) {
+  return `/attractions/${slug}`;
+}
+
+export function localAttraction(lang: NearbyLanguage, slug: string) {
+  return `/${lang}${attractionPath(slug)}/`;
+}

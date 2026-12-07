@@ -1,0 +1,1228 @@
+[
+  {
+    "slug": "turtle-rock",
+    "group": "east",
+    "kind": "outdoor",
+    "names": {
+      "zh": "乌龟岩",
+      "en": "Turtle Rock",
+      "ja": "亀岩",
+      "ko": "거북바위",
+      "mn": "Мэлхий хад",
+      "ru": "Скала Черепаха"
+    },
+    "stories": {
+      "zh": "在停车区外的谷地正面看龟首与龟背，再沿道路旁空地侧看花岗岩层理；低角度能把石龟和背后的山脊放入同一画面。",
+      "en": "Start on the valley floor for the turtle’s head and shell, then look sideways across the granite seams. A low angle puts the rock silhouette against the ridge.",
+      "ja": "谷底の正面から亀の頭と甲羅を見たら、横へ移動して花崗岩の割れ目を観察しましょう。低い位置からは背後の稜線も画面に入ります。",
+      "ko": "골짜기 정면에서 거북 머리와 등딱지를 본 뒤 옆으로 이동해 화강암의 결을 살펴보세요. 낮은 자세에서는 뒤쪽 능선도 한 화면에 담깁니다.",
+      "mn": "Хөндийн ёроолоос мэлхийн толгой, хуягийг хараад хажуугаас боржин хадны ан цавыг ажиглаарай. Нам цэгээс арын уулын хяр зурагт хамт багтана.",
+      "ru": "Сначала посмотрите на голову и панцирь с дна долины, затем оцените трещины в граните сбоку. С низкой точки скала выделяется на фоне хребта."
+    },
+    "mapArea": "Gorkhi-Terelj National Park, Nalaikh",
+    "duration": {
+      "zh": "30–45 分钟",
+      "en": "30–45 minutes",
+      "ja": "30–45分",
+      "ko": "30–45분",
+      "mn": "30–45 минут",
+      "ru": "30–45 минут"
+    },
+    "page": 41,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=41",
+    "width": 490,
+    "height": 266,
+    "manager": {
+      "zh": "乌龟岩位于戈尔希－特勒吉国家公园保护区内，公园由专门保护管理机构管辖。",
+      "en": "Turtle Rock lies within the protected area overseen by the Gorkhi-Terelj National Park administration.",
+      "ja": "亀岩はゴルヒ・テレルジ国立公園の保護管理区域にあります。",
+      "ko": "거북바위는 고르히테를지 국립공원 관리 기관의 보호구역에 있습니다.",
+      "mn": "Мэлхий хад Горхи-Тэрэлжийн хамгаалалтын захиргааны харьяалах бүсэд оршино.",
+      "ru": "Скала находится на охраняемой территории администрации парка Горхи-Тэрэлж."
+    },
+    "source": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=59",
+    "managerSource": "https://mpa.gov.mn/pas/list",
+    "transport": {
+      "zh": "从纳来哈方向驶入特勒吉，按「Мэлхий хад」导航到谷底岩体附近。短停可在此下车拍照，再另行导航去禅修寺。",
+      "en": "Enter Terelj from the Nalaikh side and navigate to Melkhii Khad on the valley floor. Stop here for photographs and use a separate pin for the meditation temple.",
+      "ja": "ナライフ側からテレルジに入り、谷底のメルヒー・ハドを目的地にします。撮影後は瞑想寺院を別に設定しましょう。",
+      "ko": "날라이흐 쪽에서 테를지로 들어와 골짜기의 멜히 하드로 이동하세요. 이곳에서 사진을 찍고 명상 사원은 따로 검색하세요.",
+      "mn": "Налайхын талаас Тэрэлж рүү орж, хөндий дэх Мэлхий хад руу чиглүүлээрэй. Энд зураг аваад бясалгалын хийд рүү тусдаа байршлаар явна.",
+      "ru": "Въезжайте в Тэрэлж со стороны Налайха и укажите Мэлхий хад в долине. После остановки для съёмки задайте отдельную точку храма."
+    }
+  },
+  {
+    "slug": "aryabal",
+    "group": "east",
+    "kind": "temple",
+    "names": {
+      "zh": "阿里亚巴尔禅修寺",
+      "en": "Aryabal Meditation Temple",
+      "ja": "アリヤバル瞑想寺院",
+      "ko": "아리야발 명상 사원",
+      "mn": "Арьяабалын бясалгалын хийд",
+      "ru": "Храм медитации Арьяабал"
+    },
+    "stories": {
+      "zh": "禅修寺建在特勒吉山坡上，白色山阶把寺院与谷底连起来。登阶前先拍全景，走到上方再回望山谷。",
+      "en": "A white stairway links the Terelj valley to this hillside meditation temple. Frame the whole ascent from below, then turn back toward the valley at the top.",
+      "ja": "テレルジの谷と山腹の瞑想寺院を白い階段がつなぎます。下から階段全体を撮り、上では谷を振り返りましょう。",
+      "ko": "하얀 계단이 테를지 골짜기와 산비탈의 명상 사원을 잇습니다. 아래에서 전체 계단을 담고 위에 올라 계곡을 돌아보세요.",
+      "mn": "Цагаан шат Тэрэлжийн хөндийг уулын энгэр дэх бясалгалын хийдтэй холбоно. Доороос шатыг бүхлээр нь авч, дээрээс хөндий рүү эргэж хараарай.",
+      "ru": "Белая лестница соединяет долину Тэрэлжа с храмом на склоне. Снизу снимите весь подъём, а наверху обернитесь к долине."
+    },
+    "mapArea": "Gorkhi-Terelj National Park, Nalaikh",
+    "duration": {
+      "zh": "60–90 分钟",
+      "en": "60–90 minutes",
+      "ja": "60–90分",
+      "ko": "60–90분",
+      "mn": "60–90 минут",
+      "ru": "60–90 минут"
+    },
+    "page": 59,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=59",
+    "width": 490,
+    "height": 281,
+    "transport": {
+      "zh": "从乌龟岩沿公园谷地继续往寺院方向走。乌兰巴托旅游局把两处距离列为约 3 公里，先到寺院步道起点再徒步登阶。",
+      "en": "Continue along the park valley from Turtle Rock. The city tourism guide puts the temple about 3 km away. Get to the path entrance before starting the stair climb.",
+      "ja": "亀岩から谷沿いに進みます。市の観光案内では寺院まで約3 kmです。参道の入口から階段を上りましょう。",
+      "ko": "거북바위에서 계곡을 따라 갑니다. 시 관광 안내에 따르면 사원까지 약 3km입니다. 길의 입구에 도착한 뒤 계단을 오르세요.",
+      "mn": "Мэлхий хадаас хөндийгөөр үргэлжлүүлнэ. Хотын аяллын хөтөч хийдийг 3 км орчим зайтай гэж тэмдэглэсэн. Жимийн эхээс шатаар өгсөнө.",
+      "ru": "Продолжайте от Скалы Черепахи по долине. По городскому путеводителю до храма около 3 км. Подъём по лестнице начинайте от входа на тропу."
+    }
+  },
+  {
+    "slug": "terelj",
+    "group": "east",
+    "kind": "outdoor",
+    "names": {
+      "zh": "戈尔希－特勒吉国家公园",
+      "en": "Gorkhi-Terelj National Park",
+      "ja": "ゴルヒ・テレルジ国立公園",
+      "ko": "고르히테를지 국립공원",
+      "mn": "Горхи Тэрэлжийн байгалийн цогцолборт газар",
+      "ru": "Национальный парк Горхи-Тэрэлж"
+    },
+    "stories": {
+      "zh": "图勒河与特勒吉河的谷地、针叶林和花岗岩各有不同的景观。第一次来可先沿主路到岩石景观最集中的一段，再把河谷留作散步。",
+      "en": "Granite outcrops, conifer slopes and the Tuul–Terelj river valleys give the park three distinct landscapes. Start with the main road and leave time for a walk in the valley.",
+      "ja": "花崗岩、針葉樹林、トール川とテレルジ川の谷が公園の異なる表情を見せます。まず幹線道路沿いの岩場を見て、谷の散策時間を残しましょう。",
+      "ko": "화강암 바위, 침엽수 숲, 톨강과 테를지강 골짜기가 서로 다른 풍경을 이룹니다. 큰길의 바위 지대부터 보고 계곡을 걸을 시간을 남겨두세요.",
+      "mn": "Боржин цохио, шилмүүст ой, Туул ба Тэрэлжийн хөндий тус бүр өөр төрхтэй. Гол замын хадтай хэсгийг эхэлж үзээд хөндийгөөр алхах цаг гаргаарай.",
+      "ru": "Гранитные скалы, хвойные склоны и долины Туула и Тэрэлжа образуют разные пейзажи. Начните с выступов у главной дороги и оставьте время на прогулку по долине."
+    },
+    "mapArea": "Nalaikh, Ulaanbaatar",
+    "duration": {
+      "zh": "180–300 分钟",
+      "en": "180–300 minutes",
+      "ja": "180–300分",
+      "ko": "180–300분",
+      "mn": "180–300 минут",
+      "ru": "180–300 минут"
+    },
+    "page": 58,
+    "photo": "https://commons.wikimedia.org/wiki/File:Gorkhi-Terelj_National_Park.jpg",
+    "width": 1150,
+    "height": 863,
+    "manager": {
+      "zh": "戈尔希－特勒吉国家公园保护管理机构负责公园保护区。",
+      "en": "The Gorkhi-Terelj National Park administration oversees the protected area.",
+      "ja": "ゴルヒ・テレルジ国立公園の保護管理機関が保護区を管轄しています。",
+      "ko": "고르히테를지 국립공원 보호관리 기관이 보호구역을 관할합니다.",
+      "mn": "Байгалийн цогцолборт газрын хамгаалалтын захиргаа тусгай хамгаалалттай бүсийг хариуцдаг.",
+      "ru": "За охраняемую территорию отвечает администрация национального парка Горхи-Тэрэлж."
+    },
+    "source": "https://www.gomongolia.gov.mn/explore-experience/",
+    "managerSource": "https://mpa.gov.mn/pas/list"
+  },
+  {
+    "slug": "13th-century",
+    "group": "east",
+    "kind": "camp",
+    "names": {
+      "zh": "十三世纪文化村",
+      "en": "13th Century Complex",
+      "ja": "13世紀文化村",
+      "ko": "13세기 문화단지",
+      "mn": "13-р зуун цогцолбор",
+      "ru": "Комплекс «XIII век»"
+    },
+    "stories": {
+      "zh": "文化村用现代重建的营地展示十三世纪蒙古的生活主题。先看营地如何分布在山谷，再看蒙古包的围毡、门向与室内陈设。",
+      "en": "The recreation of a thirteenth-century camp puts Mongolian life into a landscape you can walk through. Compare the layout of the compounds, then look at ger doors, felt covers and interiors.",
+      "ja": "再現された13世紀の営地を歩きながら蒙古の暮らしを学べます。谷に点在する区画を見比べ、ゲルの扉やフェルト、室内のしつらえに注目しましょう。",
+      "ko": "13세기 몽골 생활을 재현한 야영지를 걸어서 둘러봅니다. 골짜기 캠프 배치와 게르의 문, 펠트 덮개, 내부 살림을 차례로 살펴보세요.",
+      "mn": "Сэргээн байгуулсан отгуудаар алхаж XIII зууны монгол ахуйтай танилцана. Хөндийд тархсан отгуудыг харьцуулж, гэрийн үүд, эсгий бүрээс, доторх эдлэлийг ажиглаарай.",
+      "ru": "Современная реконструкция лагерей показывает монгольский быт XIII века. Сравните расположение стоянок в долине, двери юрт, войлочные покрытия и обстановку."
+    },
+    "mapArea": "Erdene, Töv",
+    "duration": {
+      "zh": "120–180 分钟",
+      "en": "120–180 minutes",
+      "ja": "120–180分",
+      "ko": "120–180분",
+      "mn": "120–180 минут",
+      "ru": "120–180 минут"
+    },
+    "page": 40,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=40",
+    "width": 490,
+    "height": 266,
+    "area": {
+      "zh": "中央省额尔德尼苏木",
+      "en": "Erdene soum, Töv",
+      "ja": "トゥブ県エルデネ郡",
+      "ko": "투브주 에르데네 솜",
+      "mn": "Төв аймаг, Эрдэнэ сум",
+      "ru": "Сомон Эрдэнэ, аймак Тув"
+    },
+    "manager": {
+      "zh": "Genco Tour Bureau 提供文化村参观与行程咨询。入场活动与接送可在出发前向其询问。",
+      "en": "Genco Tour Bureau arranges visits to the complex. Ask its office about the day’s activities and transfers.",
+      "ja": "ゲンコ・ツアー・ビューローが文化村への訪問を手配します。体験内容や送迎は同社窓口に問い合わせましょう。",
+      "ko": "겐코 투어 뷰로에서 문화단지 방문을 주선합니다. 당일 체험과 이동편은 이 업체에 문의하세요.",
+      "mn": "Женко Тур Бюро цогцолборт зочлох аялал зохион байгуулдаг. Тухайн өдрийн хөтөлбөр, унааг тус байгууллагаас лавлаарай.",
+      "ru": "Бюро «Генко Тур» организует посещения комплекса. Уточняйте у него программу дня и трансфер."
+    },
+    "managerSource": "https://www.genco-tour.mn/contact/"
+  },
+  {
+    "slug": "monks-cave",
+    "group": "east",
+    "kind": "outdoor",
+    "names": {
+      "zh": "百僧洞",
+      "en": "Cave of the Hundred Monks",
+      "ja": "百僧の洞窟",
+      "ko": "백승 동굴",
+      "mn": "Зуун ламын агуй",
+      "ru": "Пещера ста монахов"
+    },
+    "stories": {
+      "zh": "路旁的岩壁遮住洞口，地方故事把它与僧人在宗教迫害时期的避难联系起来。站在入口外，让岩壁的亮面与洞内阴影同框。",
+      "en": "The roadside rock folds over the cave mouth. Local accounts link it to monks seeking refuge during religious persecution. Photograph the mouth from outside with the lit rock and dark recess in frame.",
+      "ja": "道路脇の岩が開口部を覆う洞窟です。地元には宗教弾圧から僧侶が逃れたという話が残ります。外から岩の明るい面と洞内の影を一緒に撮れます。",
+      "ko": "길가 바위가 동굴 입구를 덮습니다. 종교 탄압 시기 승려들이 몸을 피했다는 이야기가 전해집니다. 입구 밖에서 밝은 바위와 동굴의 그림자를 같이 담아보세요.",
+      "mn": "Замын хажуугийн хад агуйн амыг халхална. Хэлмэгдүүлэлтийн үед лам нар энд хоргодсон тухай нутгийн яриа бий. Гаднаас гэрэлтэй хад, агуйн сүүдрийг хамтад нь зураглаарай.",
+      "ru": "Придорожная скала нависает над входом. Местные предания связывают пещеру с укрытием монахов во время преследований. Снимайте снаружи, чтобы в кадре были освещённый камень и тёмный проём."
+    },
+    "mapArea": "Gorkhi-Terelj National Park, Nalaikh",
+    "duration": {
+      "zh": "15–25 分钟",
+      "en": "15–25 minutes",
+      "ja": "15–25分",
+      "ko": "15–25분",
+      "mn": "15–25 минут",
+      "ru": "15–25 минут"
+    },
+    "page": 41,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=41",
+    "width": 490,
+    "height": 258,
+    "source": "https://tumenkhaan.mn/attractions/"
+  },
+  {
+    "slug": "gunjiin-sum",
+    "group": "east",
+    "kind": "temple",
+    "names": {
+      "zh": "公主庙遗址",
+      "en": "Gunjiin Sum",
+      "ja": "グンジーン・スム",
+      "ko": "군진 숨 공주 사원",
+      "mn": "Гүнжийн сүм",
+      "ru": "Храм Гунжийн-сум"
+    },
+    "stories": {
+      "zh": "这处林中遗址与嫁入蒙古贵族家庭的清代公主有关。树林把院墙、建筑残迹与谷地隔开，近看石木构件比远望更容易读懂旧院落。",
+      "en": "This forest site commemorates a Qing princess who married into the Mongol nobility. Look for the surviving masonry and timber against the trees to read the former enclosure.",
+      "ja": "清朝の公主がモンゴル貴族に嫁いだ歴史に結びつく森の遺構です。木立の間から残る石積みや木材を探すと、かつての囲いの形が分かります。",
+      "ko": "몽골 귀족 가문에 혼인한 청나라 공주와 관련된 숲속 유적입니다. 나무 사이에 남은 돌담과 목재를 살피면 옛 경내의 윤곽을 읽을 수 있습니다.",
+      "mn": "Манж Чин улсын гүнж Монголын язгууртантай гэрлэсэн түүхтэй холбоотой ойн дурсгал. Моддын дундах чулуун өрлөг, модон хийцийг харвал хуучин хашааны зохион байгуулалт мэдэгдэнэ.",
+      "ru": "Лесной памятник связан с принцессой династии Цин, вышедшей замуж за монгольского вельможу. Среди деревьев рассмотрите сохранившуюся кладку и деревянные детали."
+    },
+    "mapArea": "Erdene, Töv",
+    "duration": {
+      "zh": "60–90 分钟",
+      "en": "60–90 minutes",
+      "ja": "60–90分",
+      "ko": "60–90분",
+      "mn": "60–90 минут",
+      "ru": "60–90 минут"
+    },
+    "page": 59,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=59",
+    "width": 491,
+    "height": 223,
+    "tip": {
+      "zh": "这站单留半天，出发前与熟悉当地路况的司机确认林区进出和会合点。",
+      "en": "Set aside half a day and agree on forest access and a pickup point with a driver who knows local roads.",
+      "ja": "半日を見込み、土地勘のある運転手に林道の通行と集合地点を確かめましょう。",
+      "ko": "반나절을 잡고 현지 길을 아는 기사와 숲길 통행 및 만날 곳을 확인하세요.",
+      "mn": "Хагас өдөр гаргаж, нутгийн зам мэддэг жолоочтой ойд нэвтрэх нөхцөл, уулзах цэгээ тохироорой.",
+      "ru": "Выделите полдня и согласуйте проезд по лесным дорогам и место встречи с водителем, знакомым с районом."
+    }
+  },
+  {
+    "slug": "gachuurt",
+    "group": "east",
+    "kind": "outdoor",
+    "names": {
+      "zh": "嘎楚尔特村",
+      "en": "Gachuurt Village",
+      "ja": "ガチュールト村",
+      "ko": "가추르트 마을",
+      "mn": "Гачуурт тосгон",
+      "ru": "Посёлок Гачуурт"
+    },
+    "stories": {
+      "zh": "嘎楚尔特位于乌兰巴托东侧的图勒河谷，可用作河岸观鸟的折返点。从村里约定接车地点，沿可通行的河岸走一段，观察林缘与浅滩。",
+      "en": "Gachuurt lies in the Tuul valley east of the capital. Set a pickup point in the village, then use a public riverside stretch to scan the woodland edge and shallows for birds.",
+      "ja": "首都東側、トール川の谷にある村です。村で迎車場所を決め、通行できる河畔から林縁や浅瀬の鳥を観察しましょう。",
+      "ko": "수도 동쪽 톨강 골짜기의 마을입니다. 마을에서 차를 다시 만날 곳을 정하고 통행 가능한 강변에서 숲 가장자리와 여울의 새를 관찰하세요.",
+      "mn": "Нийслэлийн зүүн талд Туулын хөндийд орших тосгон. Машинтай уулзах газраа тосгонд тохироод нийтэд нээлттэй эргээр алхаж, ойн зах ба гүехэн усны шувуудыг ажиглаарай.",
+      "ru": "Посёлок лежит в долине Туула к востоку от столицы. Договоритесь о месте встречи с водителем и пройдите по доступному берегу, наблюдая за птицами у опушки и мелководья."
+    },
+    "mapArea": "Bayanzürkh District, Ulaanbaatar",
+    "duration": {
+      "zh": "45–75 分钟",
+      "en": "45–75 minutes",
+      "ja": "45–75分",
+      "ko": "45–75분",
+      "mn": "45–75 минут",
+      "ru": "45–75 минут"
+    },
+    "photo": "https://ikon.mn/n/1lxb",
+    "width": 1150,
+    "height": 863,
+    "source": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=70"
+  },
+  {
+    "slug": "manzushir",
+    "group": "outer",
+    "kind": "temple",
+    "names": {
+      "zh": "曼珠希尔寺遗址",
+      "en": "Manzushir Monastery",
+      "ja": "マンジュシル寺院跡",
+      "ko": "만주쉬르 사원터",
+      "mn": "Манзуширын хийд",
+      "ru": "Монастырь Манзушир"
+    },
+    "stories": {
+      "zh": "寺址位于博格达汗山南坡，历史可追溯至十八世纪。先辨认台基与残墙，再从坡下取景，把寺址与它背后的森林放进同一张照片。",
+      "en": "This eighteenth-century monastery site sits on the south side of Bogd Khan Mountain. Pick out the foundations and surviving walls, then photograph the site with the forest rising behind it.",
+      "ja": "ボグド・ハーン山南麓にある18世紀の寺院跡です。基壇と残壁を見分けたら、斜面の下から背後の森も入れて撮影しましょう。",
+      "ko": "복드 칸 산 남사면에 자리한 18세기 사원터입니다. 기단과 남은 벽을 살피고 비탈 아래에서 뒤편 숲을 함께 담아보세요.",
+      "mn": "Богд хан уулын өвөрт XVIII зууны хийдийн туурь бий. Суурь, үлдсэн ханыг таньж хараад доороос нь арын ойтой хамт зураглаарай.",
+      "ru": "Монастырь XVIII века стоял на южном склоне Богд-Хан-Уула. Рассмотрите фундаменты и остатки стен, затем снимите памятник на фоне леса выше по склону."
+    },
+    "mapArea": "Zuunmod, Töv",
+    "duration": {
+      "zh": "90–120 分钟",
+      "en": "90–120 minutes",
+      "ja": "90–120分",
+      "ko": "90–120분",
+      "mn": "90–120 минут",
+      "ru": "90–120 минут"
+    },
+    "page": 57,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=57",
+    "width": 490,
+    "height": 388,
+    "area": {
+      "zh": "中央省宗莫德，博格达汗山南坡",
+      "en": "Zuunmod, Töv, south slope of Bogd Khan Mountain",
+      "ja": "トゥブ県ズーンモド、ボグド・ハーン山南麓",
+      "ko": "투브주 준모드, 복드 칸 산 남사면",
+      "mn": "Төв аймаг, Зуунмод, Богд хан уулын өвөр",
+      "ru": "Зуунмод, аймак Тув, южный склон Богд-Хан-Уула"
+    }
+  },
+  {
+    "slug": "bogd-khan-mountain",
+    "group": "outer",
+    "kind": "outdoor",
+    "names": {
+      "zh": "博格达汗山",
+      "en": "Bogd Khan Mountain",
+      "ja": "ボグド・ハーン山",
+      "ko": "복드 칸 산",
+      "mn": "Богд хан уул",
+      "ru": "Гора Богд-Хан-Уул"
+    },
+    "stories": {
+      "zh": "博格达汗山位于乌兰巴托南侧，林带和开阔山坡构成徒步的两段景观。从选定步道上山，进林前记住路口，返程按来路下撤。",
+      "en": "The mountain south of Ulaanbaatar alternates open slopes and forest. Choose a named trailhead, note the junction before entering the trees, and plan to descend the same route.",
+      "ja": "ウランバートル南の山は開けた斜面と森林が交互に現れます。登山口を決め、林に入る前の分岐を覚えて、同じ道で下山しましょう。",
+      "ko": "울란바토르 남쪽 산에는 탁 트인 비탈과 숲이 이어집니다. 이름이 있는 들머리를 정하고 숲에 들기 전 갈림길을 기억해 같은 길로 내려오세요.",
+      "mn": "Улаанбаатарын өмнөх ууланд задгай энгэр, ой ээлжилнэ. Нэртэй жимийн эх сонгож, ойд орохын өмнөх салааг тогтоогоод ирсэн замаараа буугаарай.",
+      "ru": "На горе к югу от Улан-Батора открытые склоны сменяются лесом. Выберите обозначенное начало тропы, запомните развилку перед лесом и возвращайтесь тем же путём."
+    },
+    "mapArea": "Zaisan trailhead, Ulaanbaatar",
+    "duration": {
+      "zh": "120–180 分钟",
+      "en": "120–180 minutes",
+      "ja": "120–180分",
+      "ko": "120–180분",
+      "mn": "120–180 минут",
+      "ru": "120–180 минут"
+    },
+    "page": 74,
+    "photo": "https://commons.wikimedia.org/wiki/File:Bogd_Khan_Uul_Mount_view_from_Ulan_Bator,_Mongolia.JPG",
+    "width": 1150,
+    "height": 863,
+    "source": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=74"
+  },
+  {
+    "slug": "khustai",
+    "group": "outer",
+    "kind": "outdoor",
+    "names": {
+      "zh": "呼斯台国家公园",
+      "en": "Khustai National Park",
+      "ja": "ホスタイ国立公園",
+      "ko": "후스타이 국립공원",
+      "mn": "Хустайн нурууны байгалийн цогцолборт газар",
+      "ru": "Национальный парк Хустай"
+    },
+    "stories": {
+      "zh": "呼斯台以普氏野马回归草原而闻名。先在游客中心了解保护项目，再到工作人员建议的观察区，用望远镜辨认成群的野马。",
+      "en": "Khustai is known for returning Przewalski’s horses, or takhi, to the steppe. Read about the programme at the visitor centre and use binoculars at the viewing area recommended by staff.",
+      "ja": "ホスタイはモウコノウマの草原への再導入で知られます。ビジターセンターで取り組みを学び、スタッフが案内する場所から双眼鏡で観察しましょう。",
+      "ko": "후스타이는 프르제발스키말을 초원에 되돌려 보낸 곳입니다. 방문자센터에서 복원 사업을 살핀 뒤 직원이 안내하는 곳에서 쌍안경으로 보세요.",
+      "mn": "Хустай нь тахийг тал нутагт сэргээн нутагшуулснаараа алдартай. Зочны төвд төслийн талаар уншаад ажилтны заасан цэгээс дурангаар ажиглаарай.",
+      "ru": "Хустай известен возвращением лошадей Пржевальского в степь. Сначала познакомьтесь с программой в визит-центре, затем наблюдайте в бинокль с площадки, указанной сотрудниками."
+    },
+    "mapArea": "Altanbulag, Töv",
+    "duration": {
+      "zh": "150–240 分钟",
+      "en": "150–240 minutes",
+      "ja": "150–240分",
+      "ko": "150–240분",
+      "mn": "150–240 минут",
+      "ru": "150–240 минут"
+    },
+    "page": 57,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=57",
+    "width": 1006,
+    "height": 458,
+    "manager": {
+      "zh": "呼斯台国家公园信托机构负责保护区管理、野马保护与生态旅游。",
+      "en": "The Hustai National Park Trust manages the protected area, with units for conservation and ecotourism.",
+      "ja": "ホスタイ国立公園トラストが保護区を管理し、自然保護とエコツーリズムを担当しています。",
+      "ko": "후스타이 국립공원 신탁기관이 보호구역을 관리하며 자연 보호와 생태 관광을 맡습니다.",
+      "mn": "Хустайн цогцолборт газрын төв хамгаалалтын захиргааны үүргийг гүйцэтгэж, хамгаалал ба эко аяллыг хариуцдаг.",
+      "ru": "Фонд национального парка Хустай управляет охраняемой территорией и отвечает за охрану природы и экотуризм."
+    },
+    "source": "https://www.hustai.mn/structure/",
+    "photoTip": {
+      "zh": "在指定观察点用长焦或望远镜看普氏野马，保留马群与草坡的距离感。",
+      "en": "Use a long lens or binoculars at the designated viewing point and keep the herd within its steppe setting.",
+      "ja": "指定の観察場所から双眼鏡や望遠レンズを使い、草原の中の群れを撮りましょう。",
+      "ko": "정해진 관찰 지점에서 망원렌즈나 쌍안경을 이용해 초원 속 말 무리를 담으세요.",
+      "mn": "Зориулалтын цэгээс дуран ашиглаж, тахийн сүргийг тал нутгийн орчинтой нь хамт зураглаарай.",
+      "ru": "На указанной площадке пользуйтесь длиннофокусным объективом или биноклем. Включите в кадр и табун, и степной склон."
+    }
+  },
+  {
+    "slug": "aglag",
+    "group": "outer",
+    "kind": "temple",
+    "names": {
+      "zh": "阿格拉格寺",
+      "en": "Aglag Buteel Monastery",
+      "ja": "アグラグ・ブテール寺院",
+      "ko": "아글라그 부텔 사원",
+      "mn": "Аглаг бүтээлийн хийд",
+      "ru": "Монастырь Аглаг Бутээл"
+    },
+    "stories": {
+      "zh": "寺院把林坡上的岩石与佛教造像纳入参观路线。先从下方拍寺院屋檐，再沿允许通行的步道留意岩面上的细节。",
+      "en": "Buddhist carvings and natural rock shape the route around this forest monastery. Frame the roofs from below, then look for details in the rock along the permitted path.",
+      "ja": "森の寺院を巡る道に岩と仏教彫刻が組み込まれています。下から屋根を眺めた後、通行できる道に沿って岩の細部を見てください。",
+      "ko": "숲속 사원의 길에는 자연 암석과 불교 조각이 어우러집니다. 아래에서 지붕을 찍고 출입할 수 있는 길을 따라 바위의 세부를 살펴보세요.",
+      "mn": "Ойн хийдийн замд байгалийн хад, буддын сийлбэр хосолно. Доороос дээврийг зураглаад зөвшөөрсөн замаар хадны нарийн хийцийг ажиглаарай.",
+      "ru": "В маршрут лесного монастыря вписаны скалы и буддийские изображения. Снимите крыши снизу, затем рассмотрите детали на камне вдоль разрешённой тропы."
+    },
+    "mapArea": "Dalyn Am, Bornuur, Töv",
+    "duration": {
+      "zh": "90–120 分钟",
+      "en": "90–120 minutes",
+      "ja": "90–120分",
+      "ko": "90–120분",
+      "mn": "90–120 минут",
+      "ru": "90–120 минут"
+    },
+    "page": 56,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=56",
+    "width": 490,
+    "height": 389
+  },
+  {
+    "slug": "khaanii-khuree",
+    "group": "outer",
+    "kind": "camp",
+    "names": {
+      "zh": "汗庭文化园",
+      "en": "Chinggis Khaanii Khuree",
+      "ja": "チンギス・ハーニー・フレー",
+      "ko": "칭기스 카니 후레",
+      "mn": "Чингис хааны хүрээ",
+      "ru": "Комплекс «Чингис хааны хурээ»"
+    },
+    "stories": {
+      "zh": "汗庭文化园把蒙古包营地布置在山坡草地上。先从整体看营地布局，再近看毡房围护与入口装饰。",
+      "en": "Ger compounds spread across a grassy hillside at Khaanii Khuree. Take in the overall camp arrangement before comparing the felt walls and decorated entries up close.",
+      "ja": "ハーニー・フレーでは草地の斜面にゲルが並びます。まず配置全体を眺め、近くでフェルトの壁と入口の装飾を見比べましょう。",
+      "ko": "카니 후레에서는 풀밭 비탈에 게르가 펼쳐집니다. 먼저 전체 배치를 보고 가까이에서 펠트 벽과 입구 장식을 비교하세요.",
+      "mn": "Хааны хүрээний гэрүүд ногоон энгэрт тархан байрлана. Эхлээд хүрээг бүхлээр нь хараад ойроос эсгий хана, үүдний чимгийг харьцуулаарай.",
+      "ru": "Юрты Хааны хурээ стоят на травянистом склоне. Сначала оцените расположение лагеря, затем сравните войлочные стены и украшения входов."
+    },
+    "mapArea": "Bogd Khan Uul, Ulaanbaatar",
+    "duration": {
+      "zh": "60–120 分钟",
+      "en": "60–120 minutes",
+      "ja": "60–120分",
+      "ko": "60–120분",
+      "mn": "60–120 минут",
+      "ru": "60–120 минут"
+    },
+    "page": 56,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=56",
+    "width": 670,
+    "height": 350
+  },
+  {
+    "slug": "sukhbaatar-square",
+    "group": "city",
+    "kind": "public",
+    "names": {
+      "zh": "苏赫巴托尔广场",
+      "en": "Sukhbaatar Square",
+      "ja": "スフバートル広場",
+      "ko": "수흐바타르 광장",
+      "mn": "Сүхбаатарын талбай",
+      "ru": "Площадь Сухэ-Батора"
+    },
+    "stories": {
+      "zh": "从广场中部的骑马像向北看，可把政府宫与大片铺地连成一条视线。移到边缘斜拍，更容易交代广场的尺度与四周建筑。",
+      "en": "The view north from the equestrian monument leads across the paving to Government Palace. For a sense of scale, move to the edge and frame the square diagonally.",
+      "ja": "騎馬像から北を向くと舗装広場の向こうに政府宮殿が見えます。広場の大きさを出すには端から斜めに撮りましょう。",
+      "ko": "기마상에서 북쪽을 보면 넓은 포장 광장 너머 정부청사가 보입니다. 광장의 규모를 담으려면 가장자리에서 대각선으로 찍어보세요.",
+      "mn": "Морьт хөшөөнөөс хойш харахад өргөн талбайн цаана Төрийн ордон харагдана. Хэмжээг нь харуулахын тулд захаас ташуу зураглаарай.",
+      "ru": "От конной статуи открывается вид на Дворец правительства через всю площадь. С края по диагонали хорошо видны её масштаб и окружающие здания."
+    },
+    "mapArea": "Sukhbaatar District, Ulaanbaatar",
+    "duration": {
+      "zh": "25–45 分钟",
+      "en": "25–45 minutes",
+      "ja": "25–45分",
+      "ko": "25–45분",
+      "mn": "25–45 минут",
+      "ru": "25–45 минут"
+    },
+    "page": 36,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=36",
+    "width": 1004,
+    "height": 603
+  },
+  {
+    "slug": "chinggis-museum",
+    "group": "city",
+    "kind": "museum",
+    "names": {
+      "zh": "成吉思汗国家博物馆",
+      "en": "Chinggis Khaan National Museum",
+      "ja": "チンギス・ハーン国立博物館",
+      "ko": "칭기즈 칸 국립박물관",
+      "mn": "Чингис хаан үндэсний музей",
+      "ru": "Национальный музей Чингисхана"
+    },
+    "stories": {
+      "zh": "博物馆于 2022 年开放，通过不同展层讲述蒙古诸汗与历代政权。入馆先看楼层图，按自己最想看的时期选展厅，最后再留时间给门面金色纹饰。",
+      "en": "Opened in 2022, the museum presents Mongolian khans and states across several floors. Read the floor plan to prioritise your period, then make time for the gold emblems on the façade.",
+      "ja": "2022年開館。複数の階にわたり歴代のハーンと国家を紹介しています。館内図で関心のある時代を選び、最後に外壁の金色の紋章も見ましょう。",
+      "ko": "2022년에 문을 연 박물관은 여러 층에서 몽골의 칸과 역대 국가를 소개합니다. 층별 안내도를 보고 관심 있는 시대부터 본 뒤 정면의 금빛 문양도 살펴보세요.",
+      "mn": "2022 онд нээгдсэн музей олон давхарт Монголын хаад, төр улсуудын түүхийг үзүүлнэ. Давхрын зураглалаас сонирхсон үеэ сонгож, гарахдаа нүүрэн талын алтан чимгийг хараарай.",
+      "ru": "Музей открылся в 2022 году. Залы на нескольких этажах посвящены монгольским ханам и государствам. Начните с плана этажей и оставьте время на золотые эмблемы фасада."
+    },
+    "mapArea": "J. Sambuu Street, Chingeltei District, Ulaanbaatar",
+    "duration": {
+      "zh": "120–180 分钟",
+      "en": "120–180 minutes",
+      "ja": "120–180分",
+      "ko": "120–180분",
+      "mn": "120–180 минут",
+      "ru": "120–180 минут"
+    },
+    "page": 36,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=36",
+    "width": 490,
+    "height": 295,
+    "manager": {
+      "zh": "成吉思汗国家博物馆负责馆内常设展、导览和售票。",
+      "en": "The Chinggis Khaan National Museum runs the permanent galleries, guided tours and ticketing.",
+      "ja": "チンギス・ハーン国立博物館が常設展示、ガイドツアー、入場券を管理しています。",
+      "ko": "칭기즈 칸 국립박물관이 상설 전시와 해설, 매표를 운영합니다.",
+      "mn": "Чингис хаан үндэсний музей байнгын үзэсгэлэн, тайлбарт аялал, тасалбарыг хариуцдаг.",
+      "ru": "Национальный музей Чингисхана ведёт постоянную экспозицию, экскурсии и продажу билетов."
+    },
+    "hours": {
+      "zh": "5 月 15 日至 9 月 14 日每天 09:00–20:00，售票至 19:00。9 月 15 日至次年 5 月 14 日周三至周一 09:00–17:00，售票至 16:00，周二闭馆。",
+      "en": "15 May–14 September daily 09:00–20:00, ticket office closes at 19:00. 15 September–14 May Wednesday–Monday 09:00–17:00, ticket office closes at 16:00. Closed Tuesdays in winter.",
+      "ja": "5月15日～9月14日は毎日09:00～20:00、発券は19:00まで。9月15日～5月14日は水曜～月曜09:00～17:00、発券は16:00まで。冬季は火曜休館。",
+      "ko": "5월 15일~9월 14일 매일 09:00~20:00, 매표는 19:00까지입니다. 9월 15일~5월 14일 수요일~월요일 09:00~17:00, 매표는 16:00까지이며 겨울 화요일은 휴관입니다.",
+      "mn": "5 сарын 15-наас 9 сарын 14 хүртэл өдөр бүр 09:00–20:00, касс 19:00 хүртэл. 9 сарын 15-наас 5 сарын 14 хүртэл лхагваас даваа гарагт 09:00–17:00, касс 16:00 хүртэл. Өвлийн хуваариар мягмар гарагт амарна.",
+      "ru": "С 15 мая по 14 сентября ежедневно 09:00–20:00, касса до 19:00. С 15 сентября по 14 мая со среды по понедельник 09:00–17:00, касса до 16:00. По вторникам зимой закрыто."
+    },
+    "fee": {
+      "zh": "一楼售票处、自助机和官网列出的购票渠道均可购票。馆方列出的摄影许可为 50,000 蒙古图格里克，另计。",
+      "en": "Buy at the first-floor ticket office, kiosk or through the museum’s online ticket channel. The museum lists a separate photography permit of MNT 50,000.",
+      "ja": "1階の窓口、自動券売機、または公式オンライン窓口で購入できます。館内撮影許可は別途50,000トゥグルグと案内されています。",
+      "ko": "1층 매표소, 무인 발권기나 공식 온라인 창구에서 표를 살 수 있습니다. 박물관이 안내하는 사진 촬영 허가는 별도 50,000투그릭입니다.",
+      "mn": "Нэгдүгээр давхрын касс, киоск эсвэл музейн цахим сувгаар тасалбар авна. Музейн мэдээллээр зураг авах зөвшөөрөл 50,000 төгрөгийн тусдаа төлбөртэй.",
+      "ru": "Билет можно купить на первом этаже в кассе, терминале или через официальный онлайн-канал. Разрешение на съёмку стоит отдельно 50 000 тугриков по данным музея."
+    },
+    "area": {
+      "zh": "乌兰巴托青格尔泰区，桑布街",
+      "en": "J. Sambuu Street, Chingeltei District, Ulaanbaatar",
+      "ja": "ウランバートル、チンゲルテイ区、J・サンブー通り",
+      "ko": "울란바토르 칭겔테이구 잠부 거리",
+      "mn": "Улаанбаатар, Чингэлтэй дүүрэг, Ж. Самбуугийн гудамж",
+      "ru": "Улица Ж. Самбуу, район Чингэлтэй, Улан-Батор"
+    },
+    "source": "https://chinggismuseum.com/en/visit",
+    "transport": {
+      "zh": "前往青格尔泰区桑布街的馆舍。从苏赫巴托尔广场往北侧街区步行即可到达，进馆先到一楼售票区。",
+      "en": "Head to the J. Sambuu Street building in Chingeltei, a short walk from the north side of Sukhbaatar Square. Ticketing is on the first floor.",
+      "ja": "チンゲルテイ区J・サンブー通りの館へ向かいます。スフバートル広場の北側から徒歩で、1階の券売所を目指しましょう。",
+      "ko": "칭겔테이구 잠부 거리의 건물로 가세요. 수흐바타르 광장 북쪽에서 걸어갈 수 있고 매표는 1층입니다.",
+      "mn": "Чингэлтэй дүүргийн Ж. Самбуугийн гудамж дахь музей рүү явна. Сүхбаатарын талбайн хойд талаас алхаж, нэгдүгээр давхрын касст очоорой.",
+      "ru": "Здание находится на улице Ж. Самбуу в районе Чингэлтэй, рядом с северной стороной площади Сухэ-Батора. Касса расположена на первом этаже."
+    }
+  },
+  {
+    "slug": "national-museum",
+    "group": "city",
+    "kind": "museum",
+    "names": {
+      "zh": "蒙古国家博物馆",
+      "en": "National Museum of Mongolia",
+      "ja": "モンゴル国立博物館",
+      "ko": "몽골 국립박물관",
+      "mn": "Монголын үндэсний музей",
+      "ru": "Национальный музей Монголии"
+    },
+    "stories": {
+      "zh": "馆址在苏赫巴托尔广场以西。按年代看考古展与民族服饰，可以把青铜器和后世衣饰放回各自的历史语境。",
+      "en": "The museum stands west of Sukhbaatar Square. Follow the archaeological and clothing displays in order to place bronze objects and later dress in their own eras.",
+      "ja": "スフバートル広場の西にあります。考古資料と民族衣装を年代順に見ると、青銅器と後世の衣服をそれぞれの時代に位置づけられます。",
+      "ko": "수흐바타르 광장 서쪽에 있습니다. 고고 유물과 전통 복식을 시대순으로 보면 청동 유물과 후대 의복의 맥락을 이해하기 좋습니다.",
+      "mn": "Музей Сүхбаатарын талбайн баруун талд бий. Археологийн олдвор ба угсаатны хувцсыг цаг хугацааны дарааллаар үзвэл хүрэл эдлэл, хожуу үеийн хувцасны ялгаа тодорно.",
+      "ru": "Музей находится к западу от площади Сухэ-Батора. Смотрите археологические находки и костюмы по порядку, чтобы понять эпоху бронзовых предметов и позднейшей одежды."
+    },
+    "mapArea": "Sambuu Street, Sukhbaatar District, Ulaanbaatar",
+    "duration": {
+      "zh": "90–120 分钟",
+      "en": "90–120 minutes",
+      "ja": "90–120分",
+      "ko": "90–120분",
+      "mn": "90–120 минут",
+      "ru": "90–120 минут"
+    },
+    "page": 36,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=36",
+    "width": 491,
+    "height": 296,
+    "manager": {
+      "zh": "蒙古国家博物馆负责历史、考古和民族学馆藏与展示。",
+      "en": "The National Museum of Mongolia curates the history, archaeology and ethnography collections and exhibitions.",
+      "ja": "モンゴル国立博物館が歴史、考古、民族資料の収蔵と展示を担当しています。",
+      "ko": "몽골 국립박물관이 역사, 고고, 민족학 자료의 소장과 전시를 맡습니다.",
+      "mn": "Монголын үндэсний музей түүх, археологи, угсаатны цуглуулга, үзэсгэлэнг хариуцдаг.",
+      "ru": "Национальный музей Монголии ведёт исторические, археологические и этнографические коллекции и выставки."
+    },
+    "source": "https://www.nationalmuseum.mn/?lang=en&p=home",
+    "hours": {
+      "zh": "每日 09:00–18:00，公共假日 10:00–16:00。",
+      "en": "Daily 09:00–18:00. Public holidays 10:00–16:00.",
+      "ja": "毎日09:00～18:00。祝日は10:00～16:00。",
+      "ko": "매일 09:00~18:00, 공휴일 10:00~16:00입니다.",
+      "mn": "Өдөр бүр 09:00–18:00. Нийтээр амрах баярын өдөр 10:00–16:00.",
+      "ru": "Ежедневно 09:00–18:00. В государственные праздники 10:00–16:00."
+    },
+    "fee": {
+      "zh": "馆方列成人 20,000、学生 10,000 图格里克，儿童免费。",
+      "en": "The museum lists MNT 20,000 for adults, MNT 10,000 for students and free entry for children.",
+      "ja": "館の案内では大人20,000、学生10,000トゥグルグ、子どもは無料です。",
+      "ko": "박물관 안내 요금은 성인 20,000투그릭, 학생 10,000투그릭이며 어린이는 무료입니다.",
+      "mn": "Музейн мэдээллээр том хүн 20,000, оюутан 10,000 төгрөг, хүүхэд үнэгүй.",
+      "ru": "Музей указывает 20 000 тугриков для взрослых, 10 000 для студентов, детям вход бесплатный."
+    }
+  },
+  {
+    "slug": "choijin-lama",
+    "group": "city",
+    "kind": "museum",
+    "names": {
+      "zh": "乔金喇嘛庙博物馆",
+      "en": "Choijin Lama Temple Museum",
+      "ja": "チョイジン・ラマ寺院博物館",
+      "ko": "초이진 라마 사원 박물관",
+      "mn": "Чойжин ламын сүм музей",
+      "ru": "Музей храма Чойджин-ламы"
+    },
+    "stories": {
+      "zh": "二十世纪初的寺庙夹在现代楼群之间。先走过院门看层叠屋顶，再进展殿看法器和宗教艺术；院内视角最能表现新旧建筑的高度反差。",
+      "en": "Early twentieth-century temple roofs sit below modern towers. Begin with the gates and layered rooflines, then see ritual objects and religious art in the museum halls.",
+      "ja": "20世紀初頭の伽藍を現代の高層ビルが囲みます。門から重なる屋根を眺め、展示堂で法具と宗教美術を見学しましょう。",
+      "ko": "20세기 초 사원 지붕 위로 현대 고층 건물들이 보입니다. 문과 겹지붕을 먼저 보고 전시실에서 의식 도구와 종교 미술을 살펴보세요.",
+      "mn": "XX зууны эхний сүмийн дээврийг орчин үеийн өндөр барилгууд хүрээлнэ. Хаалга, давхар дээврийг хараад танхимын шашны эдлэл, урлагийг үзээрэй.",
+      "ru": "Храм начала XX века окружён современными высотками. За воротами рассмотрите ярусные крыши, затем осмотрите ритуальные предметы и религиозное искусство в залах."
+    },
+    "mapArea": "Genden Street, Ulaanbaatar",
+    "duration": {
+      "zh": "45–75 分钟",
+      "en": "45–75 minutes",
+      "ja": "45–75分",
+      "ko": "45–75분",
+      "mn": "45–75 минут",
+      "ru": "45–75 минут"
+    },
+    "page": 37,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=37",
+    "width": 490,
+    "height": 266
+  },
+  {
+    "slug": "gandan",
+    "group": "city",
+    "kind": "temple",
+    "names": {
+      "zh": "甘丹寺",
+      "en": "Gandantegchinlen Monastery",
+      "ja": "ガンダン・テクチェンリン寺院",
+      "ko": "간단텍첸링 사원",
+      "mn": "Гандантэгчэнлин хийд",
+      "ru": "Монастырь Гандантэгченлин"
+    },
+    "stories": {
+      "zh": "甘丹寺是仍有宗教活动的寺院，晨间诵经是当地旅游局推荐的到访时段。先在院中观察进殿动线，对室内和仪式摄影遵守现场提示。",
+      "en": "Gandan is an active monastery, and the city guide points visitors to morning chanting. Pause in the courtyard to see how people enter the halls and follow signs on photographing rituals.",
+      "ja": "ガンダンは今も活動する寺院で、市の案内は朝の読経を紹介しています。境内で堂への流れを見て、儀式や堂内の撮影表示に従いましょう。",
+      "ko": "간단은 지금도 종교 활동이 이뤄지는 사원으로, 시 관광 안내는 아침 독경을 소개합니다. 마당에서 출입 동선을 살피고 의식과 실내 촬영 안내를 따르세요.",
+      "mn": "Гандан нь өдөр тутмын шашны үйл ажиллагаатай хийд. Хотын хөтөч өглөөний хуралд анхаарал хандуулдаг. Танхимд орох урсгалыг ажиглаж, зураг авах зааврыг дагаарай.",
+      "ru": "Гандан — действующий монастырь, и городской путеводитель рекомендует утреннюю службу. Во дворе посмотрите, как входят в залы, и соблюдайте правила съёмки."
+    },
+    "mapArea": "Bayangol District, Ulaanbaatar",
+    "duration": {
+      "zh": "45–75 分钟",
+      "en": "45–75 minutes",
+      "ja": "45–75分",
+      "ko": "45–75분",
+      "mn": "45–75 минут",
+      "ru": "45–75 минут"
+    },
+    "page": 38,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=38",
+    "width": 490,
+    "height": 266
+  },
+  {
+    "slug": "zaisan",
+    "group": "city",
+    "kind": "public",
+    "names": {
+      "zh": "宰桑纪念碑",
+      "en": "Zaisan Memorial",
+      "ja": "ザイサン記念碑",
+      "ko": "자이승 기념탑",
+      "mn": "Зайсан толгойн дурсгал",
+      "ru": "Мемориал Зайсан"
+    },
+    "stories": {
+      "zh": "阶梯通向山顶的环形纪念壁画。先从内圈读画面，再转向外侧取景，将图勒河谷、城区与远山分层构图。",
+      "en": "Stairs lead to a ring of memorial mosaics. Read the panels from within the ring, then turn outward and frame the Tuul valley, city blocks and mountains in layers.",
+      "ja": "階段の先に円形の記念モザイクがあります。輪の内側から絵を見て、外側へ向き直り、トール川の谷と街、山を重ねましょう。",
+      "ko": "계단을 오르면 원형 기념 모자이크가 나옵니다. 안쪽에서 벽화를 보고 바깥으로 돌아 톨강 골짜기, 도심, 산을 함께 담아보세요.",
+      "mn": "Шатаар өгсөхөд дугуй дурсгалын мозайкт хүрнэ. Дотор талаас дүрслэлийг уншаад гадагш эргэж Туулын хөндий, хот, алсын уулсыг давхарлан зураглаарай.",
+      "ru": "Лестница выводит к кольцу мемориальных мозаик. Посмотрите панно изнутри, затем снимите долину Туула, городские кварталы и горы с наружной стороны."
+    },
+    "mapArea": "Khan-Uul District, Ulaanbaatar",
+    "duration": {
+      "zh": "30–60 分钟",
+      "en": "30–60 minutes",
+      "ja": "30–60分",
+      "ko": "30–60분",
+      "mn": "30–60 минут",
+      "ru": "30–60 минут"
+    },
+    "page": 63,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=63",
+    "width": 491,
+    "height": 279,
+    "tip": {
+      "zh": "把上下台阶计入行程。想拍城区全景，在日落前抵达平台，再留天亮时下山。",
+      "en": "Allow time for the stairs in both directions. For the city panorama, reach the platform before sunset and descend while there is daylight.",
+      "ja": "階段の上り下りに時間を見込みましょう。市街を撮るなら日没前に展望部に着き、明るいうちに下りましょう。",
+      "ko": "계단을 오르고 내려오는 시간을 모두 잡으세요. 시내 전경을 보려면 해가 지기 전에 전망대에 도착해 밝을 때 내려오세요.",
+      "mn": "Шатаар өгсөх, уруудах цагийг хоёуланг тооцоорой. Хотыг бүхлээр нь зураглах бол нар жаргахаас өмнө тавцанд хүрч, гэрэлтэйд буугаарай.",
+      "ru": "Учтите время на подъём и спуск. Для панорамы поднимитесь до заката и спуститесь засветло."
+    }
+  },
+  {
+    "slug": "bogd-palace",
+    "group": "city",
+    "kind": "museum",
+    "names": {
+      "zh": "博格达汗冬宫博物馆",
+      "en": "Bogd Khaan Palace Museum",
+      "ja": "ボグド・ハーン宮殿博物館",
+      "ko": "복드 칸 궁전 박물관",
+      "mn": "Богд хааны ордон музей",
+      "ru": "Дворец-музей Богдо-хана"
+    },
+    "stories": {
+      "zh": "冬宫是博格达汗留存的居所。先看寺院建筑群的入口和屋檐装饰，再走到曾用作居所的冬宫楼，比较两类建筑的尺度。",
+      "en": "The Winter Palace preserves a residence of the Bogd Khaan. Compare the gates and painted eaves of the temples with the scale of the residential palace. ",
+      "ja": "ボグド・ハーンの住居が残る冬宮です。寺院群の門と彩色された軒を見てから住居棟へ進み、規模や形を比べましょう。",
+      "ko": "복드 칸의 거처가 남아 있는 겨울궁전입니다. 사원군의 문과 채색 처마를 살펴본 뒤 주거 건물의 크기와 형태를 비교하세요.",
+      "mn": "Богд хааны ордноос өвлийн сууц хадгалагдан үлджээ. Сүмүүдийн хаалга, өнгөт дээврийн хормойг хараад ордны сууцтай хэмжээг нь харьцуулаарай.",
+      "ru": "Зимний дворец сохранил резиденцию Богдо-хана. Сравните ворота и расписные карнизы храмов с масштабом самого жилого дворца."
+    },
+    "mapArea": "Chinggis Avenue, Khan-Uul District, Ulaanbaatar",
+    "duration": {
+      "zh": "60–90 分钟",
+      "en": "60–90 minutes",
+      "ja": "60–90分",
+      "ko": "60–90분",
+      "mn": "60–90 минут",
+      "ru": "60–90 минут"
+    },
+    "page": 39,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=39",
+    "width": 490,
+    "height": 266
+  },
+  {
+    "slug": "tumen-ekh",
+    "group": "city",
+    "kind": "show",
+    "names": {
+      "zh": "图门额赫歌舞团演出场",
+      "en": "Tumen Ekh Ensemble",
+      "ja": "トゥメン・エフ劇場",
+      "ko": "투멘 에흐 공연장",
+      "mn": "Түмэн эх чуулга",
+      "ru": "Театр ансамбля «Тумэн эх»"
+    },
+    "stories": {
+      "zh": "现场演出将马头琴、歌唱与舞蹈放在同一台节目里。入座后留意旋律与服饰如何随节目转换，散场可步行回市中心。",
+      "en": "Live performances bring the horsehead fiddle, song and dance together. Once seated, watch how the sound and costumes change from one piece to the next. ",
+      "ja": "馬頭琴、歌、踊りを一つの舞台で楽しめます。席に着いたら、演目ごとに変わる音と衣装に注目しましょう。",
+      "ko": "마두금, 노래, 춤을 한 무대에서 만납니다. 자리에 앉아 곡마다 소리와 의상이 어떻게 달라지는지 살펴보세요.",
+      "mn": "Морин хуур, дуу, бүжгийг нэг тайзан дээр үзнэ. Суудалдаа суусны дараа үзүүлбэр солигдох бүрд хөг аялгуу, хувцас хэрхэн өөрчлөгдөхийг ажиглаарай.",
+      "ru": "На живом концерте звучит морин-хуур, поют и танцуют. Обратите внимание, как от номера к номеру меняются звучание и костюмы."
+    },
+    "mapArea": "National Recreation Center, Sukhbaatar District, Ulaanbaatar",
+    "duration": {
+      "zh": "60–90 分钟",
+      "en": "60–90 minutes",
+      "ja": "60–90分",
+      "ko": "60–90분",
+      "mn": "60–90 минут",
+      "ru": "60–90 минут"
+    },
+    "page": 39,
+    "photo": "https://www.tripadvisor.com/Attraction_Review-g293956-d2390064-Reviews-Tumen_Ekh_Ensemble-Ulaanbaatar.html",
+    "width": 983,
+    "height": 655,
+    "managerSource": "https://tumenekh.wordpress.com/about/contact/",
+    "manager": {
+      "zh": "图门额赫歌舞团发布演出及场地联系信息。购票时按所选场次核对入场地点。",
+      "en": "The ensemble publishes performance and venue contact information. Check the venue for your selected show when booking.",
+      "ja": "トゥメン・エフ楽団が公演と会場の連絡先を案内しています。予約時に選んだ回の会場を確認しましょう。",
+      "ko": "투멘 에흐 공연단이 공연과 장소 연락처를 안내합니다. 예약할 때 선택한 회차의 공연장을 확인하세요.",
+      "mn": "Түмэн эх чуулга тоглолт, танхимын холбоо барих мэдээллээ нийтэлдэг. Захиалахдаа сонгосон тоглолтын газрыг шалгаарай.",
+      "ru": "Ансамбль публикует контакты по выступлениям и площадкам. При покупке проверьте зал выбранного концерта."
+    }
+  },
+  {
+    "slug": "state-department-store",
+    "group": "city",
+    "kind": "shop",
+    "names": {
+      "zh": "国营百货大楼",
+      "en": "State Department Store",
+      "ja": "国営デパート",
+      "ko": "국영백화점",
+      "mn": "Улсын их дэлгүүр",
+      "ru": "Государственный универмаг"
+    },
+    "stories": {
+      "zh": "和平大道上的国营百货是乌兰巴托老牌城市商业地标。先看街道侧整片玻璃立面，再进店选看羊绒、毛毡工艺与食品包装。",
+      "en": "This long-standing Peace Avenue landmark is a good stop for cashmere, felt crafts and packaged food. Look at the glass street frontage before going inside to compare products. ",
+      "ja": "平和大通りの老舗百貨店です。通りからガラスの正面を見て、店内でカシミヤ、フェルト工芸、食品を見比べられます。",
+      "ko": "평화대로의 오래된 백화점입니다. 길에서 유리 정면을 본 뒤 안으로 들어가 캐시미어, 펠트 공예품, 포장 식품을 비교해 보세요.",
+      "mn": "Энхтайваны өргөн чөлөөний энэ дэлгүүр хотын худалдааны олон жилийн таних тэмдэг. Шилэн нүүрийг нь хараад дотроос ноолуур, эсгий эдлэл, савласан хүнс сонирхоорой.",
+      "ru": "Старейший торговый ориентир на проспекте Мира. Посмотрите на остеклённый фасад с улицы, а внутри сравните кашемир, изделия из войлока и упакованные продукты."
+    },
+    "mapArea": "Peace Avenue, Ulaanbaatar",
+    "duration": {
+      "zh": "30–60 分钟",
+      "en": "30–60 minutes",
+      "ja": "30–60分",
+      "ko": "30–60분",
+      "mn": "30–60 минут",
+      "ru": "30–60 минут"
+    },
+    "page": 44,
+    "photo": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=44",
+    "width": 491,
+    "height": 266
+  },
+  {
+    "slug": "zanabazar-museum",
+    "group": "city",
+    "kind": "museum",
+    "names": {
+      "zh": "扎那巴扎尔美术博物馆",
+      "en": "Zanabazar Museum of Fine Arts",
+      "ja": "ザナバザル美術館",
+      "ko": "자나바자르 미술관",
+      "mn": "Занабазарын нэрэмжит дүрслэх урлагийн музей",
+      "ru": "Музей изобразительных искусств имени Дзанабадзара"
+    },
+    "stories": {
+      "zh": "博物馆以扎那巴扎尔命名，重点看佛教造像的手势、莲座和金属铸造细节。先看展签确认年代，再比较同厅不同造像的比例。",
+      "en": "Named for Zanabazar, the museum rewards a close look at Buddhist sculpture: gestures, lotus bases and cast-metal details. Read the dates on the labels before comparing the figures. ",
+      "ja": "ザナバザルの名を冠し、仏像の印相、蓮華座、金属鋳造の細部が見どころです。解説で年代を確かめてから、同じ室内の像を見比べましょう。",
+      "ko": "자나바자르의 이름을 딴 미술관에서는 불상의 손짓, 연꽃 받침과 금속 주조의 세부를 보세요. 설명에서 제작 시기를 확인하고 작품을 비교하면 좋습니다.",
+      "mn": "Занабазарын нэрэмжит музейд бурхан баримлын мутрын байрлал, бадамлянхуа суурь, цутгамал хийцийг анзаараарай. Тайлбараас он үеийг уншаад баримлуудыг харьцуулаарай.",
+      "ru": "В музее имени Дзанабадзара рассмотрите жесты буддийских фигур, лотосовые пьедесталы и металлическое литьё. Сверьте датировки на этикетках и сравните пропорции."
+    },
+    "mapArea": "Tourist Street, Chingeltei District, Ulaanbaatar",
+    "duration": {
+      "zh": "45–75 分钟",
+      "en": "45–75 minutes",
+      "ja": "45–75分",
+      "ko": "45–75분",
+      "mn": "45–75 минут",
+      "ru": "45–75 минут"
+    },
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Fine_Arts_Zanabazar_Museum.jpg",
+    "width": 330,
+    "height": 248,
+    "source": "https://ubd.iss.gov.mn/files/2025/JOINING%2520INSTRUCTION_%2520UBD%25202025.pdf#page=8"
+  },
+  {
+    "slug": "military-museum",
+    "group": "city",
+    "kind": "museum",
+    "names": {
+      "zh": "蒙古军事博物馆",
+      "en": "Mongolian Military Museum",
+      "ja": "モンゴル軍事博物館",
+      "ko": "몽골 군사박물관",
+      "mn": "Монгол цэргийн музей",
+      "ru": "Музей вооружённых сил Монголии"
+    },
+    "stories": {
+      "zh": "从东城的军事博物馆看装备、制服与历史资料如何相互印证。先按展签理清年代，再比较馆藏重型装备和个人随身物品的尺度。",
+      "en": "Equipment, uniforms and documents tell different sides of military history at this eastern Ulaanbaatar museum. Use the labels to establish the timeline, then compare heavy equipment with personal items. ",
+      "ja": "市東部の軍事博物館では装備、制服、文書をあわせて見ることができます。解説で年代を整理し、大型装備と個人の携行品を見比べましょう。",
+      "ko": "울란바토르 동쪽의 군사박물관에서 장비, 군복, 문서를 함께 봅니다. 설명으로 연대를 확인한 후 대형 장비와 개인 소지품을 비교하세요.",
+      "mn": "Хотын зүүн хэсгийн музейд зэвсэг техник, дүрэмт хувцас, баримт бичиг цэргийн түүхийг өөр өөр талаас үзүүлнэ. Он цагийг уншаад хүнд техник, хувийн хэрэгслийг харьцуулаарай.",
+      "ru": "В музее на востоке города техника, форма и документы показывают разные стороны военной истории. Проследите даты и сравните крупные экспонаты с личным снаряжением."
+    },
+    "mapArea": "Peace Avenue, Bayanzürkh District, Ulaanbaatar",
+    "duration": {
+      "zh": "60–90 分钟",
+      "en": "60–90 minutes",
+      "ja": "60–90分",
+      "ko": "60–90분",
+      "mn": "60–90 минут",
+      "ru": "60–90 минут"
+    },
+    "photo": "https://commons.wikimedia.org/wiki/File:Mongolian_Military_Museum.jpg",
+    "width": 1150,
+    "height": 863,
+    "source": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=85"
+  },
+  {
+    "slug": "opera-house",
+    "group": "city",
+    "kind": "show",
+    "names": {
+      "zh": "蒙古国家歌剧芭蕾舞剧院",
+      "en": "State Opera and Ballet Theatre",
+      "ja": "国立オペラ・バレエ劇場",
+      "ko": "몽골 국립 오페라 발레 극장",
+      "mn": "Улсын дуурь бүжгийн эрдмийн театр",
+      "ru": "Государственный театр оперы и балета"
+    },
+    "stories": {
+      "zh": "歌剧芭蕾舞剧院位于苏赫巴托尔广场东侧，粉色立面面向广场。白天先从广场取景，想入内看演出则按当天剧目选场次。",
+      "en": "The theatre’s pink façade faces the east side of Sukhbaatar Square. Frame the building from the square in daylight and check the programme for an opera or ballet performance. ",
+      "ja": "スフバートル広場の東側にピンク色の正面が見えます。昼は広場から建物を撮り、観劇するなら当日のオペラやバレエの演目を確認しましょう。",
+      "ko": "수흐바타르 광장 동쪽으로 극장의 분홍색 정면이 보입니다. 낮에 광장에서 건물을 찍고 공연을 보려면 당일 오페라나 발레 일정을 살펴보세요.",
+      "mn": "Театрын ягаан нүүр Сүхбаатарын талбайн зүүн талд харагдана. Өдөр талбайгаас зураглаад тоглолт үзэх бол дуурь, бүжгийн хөтөлбөрөө шалгаарай.",
+      "ru": "Розовый фасад театра выходит на восточную сторону площади Сухэ-Батора. Снимите здание днём с площади и проверьте афишу оперы и балета."
+    },
+    "mapArea": "East side of Sukhbaatar Square, Ulaanbaatar",
+    "duration": {
+      "zh": "15–25 分钟",
+      "en": "15–25 minutes",
+      "ja": "15–25分",
+      "ko": "15–25분",
+      "mn": "15–25 минут",
+      "ru": "15–25 минут"
+    },
+    "photo": "https://www.24tsag.mn/a/223403",
+    "width": 1024,
+    "height": 683,
+    "source": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=26"
+  },
+  {
+    "slug": "drama-theatre",
+    "group": "city",
+    "kind": "show",
+    "names": {
+      "zh": "蒙古国家话剧院",
+      "en": "State Academic Drama Theatre",
+      "ja": "国立ドラマ劇場",
+      "ko": "몽골 국립 연극극장",
+      "mn": "Улсын драмын эрдмийн театр",
+      "ru": "Государственный академический театр драмы"
+    },
+    "stories": {
+      "zh": "市中心的话剧院以红色古典立面醒目。先从街边看门廊的对称布局，入场前读剧目简介，留意蒙古语演出的语言安排。",
+      "en": "The red classical façade gives the city’s drama theatre a distinct street presence. Take in the symmetry of the portico, then read the play synopsis and check the performance language before booking. ",
+      "ja": "赤い古典様式の正面が目を引く市中心部の劇場です。通りから玄関の対称性を見て、予約前にあらすじと上演言語を確認しましょう。",
+      "ko": "도심 극장의 붉은 고전주의 정면이 눈에 띕니다. 길에서 현관의 대칭 구조를 보고 예약 전 줄거리와 공연 언어를 확인하세요.",
+      "mn": "Хотын төвийн театрын улаан сонгодог нүүр анхаарал татна. Гудамжнаас үүдний тэгш хэмийг ажиглаад захиалахаасаа өмнө жүжгийн товч агуулга, хэлийг шалгаарай.",
+      "ru": "Драмтеатр в центре города выделяется красным классическим фасадом. Оцените симметрию портика, затем прочтите описание пьесы и уточните язык спектакля."
+    },
+    "mapArea": "Ulaanbaatar",
+    "duration": {
+      "zh": "15–25 分钟",
+      "en": "15–25 minutes",
+      "ja": "15–25分",
+      "ko": "15–25분",
+      "mn": "15–25 минут",
+      "ru": "15–25 минут"
+    },
+    "page": 25,
+    "photo": "https://www.mnb.mn/i/254389",
+    "width": 800,
+    "height": 603,
+    "source": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=26"
+  },
+  {
+    "slug": "dambadarjaa",
+    "group": "city",
+    "kind": "temple",
+    "names": {
+      "zh": "丹巴达尔扎寺",
+      "en": "Dambadarjaa Monastery",
+      "ja": "ダンバダルジャー寺院",
+      "ko": "담바다르자 사원",
+      "mn": "Дамбадаржаа хийд",
+      "ru": "Монастырь Дамбадаржаа"
+    },
+    "stories": {
+      "zh": "丹巴达尔扎寺建于十八世纪，用于纪念蒙古第二世哲布尊丹巴。进入院落后沿开放路径观察旧寺布局，给礼佛和寺务活动留出通道。",
+      "en": "Established in the eighteenth century in memory of Mongolia’s second Jebtsundamba, the monastery is best read through its enclosed layout. Follow public paths and keep worshippers’ approaches clear. ",
+      "ja": "18世紀に第2世ジェプツンダンバを記念して建てられた寺院です。公開通路から囲いの配置を見て、参拝者の動線を空けましょう。",
+      "ko": "18세기 몽골 제2대 젭춘담바를 기려 세워진 사원입니다. 공개 통로에서 옛 경내 배치를 살피고 참배객이 지나갈 길을 비워 두세요.",
+      "mn": "XVIII зуунд Монголын хоёрдугаар Богд Жавзандамбыг дурсаж байгуулжээ. Нээлттэй замаар явж хуучин хашааны зохион байгуулалтыг харан, сүсэгтнүүдэд зам тавиарай.",
+      "ru": "Монастырь XVIII века посвящён памяти второго монгольского Джебцзундамбы. Осмотрите планировку дворов с общедоступных дорожек и не мешайте проходу прихожан."
+    },
+    "mapArea": "Dambadarjaa Street, Sukhbaatar District, Ulaanbaatar",
+    "duration": {
+      "zh": "30–60 分钟",
+      "en": "30–60 minutes",
+      "ja": "30–60分",
+      "ko": "30–60분",
+      "mn": "30–60 минут",
+      "ru": "30–60 минут"
+    },
+    "photo": "https://www.myanmaritv.com/news/dambadarjaalin-monastery-stands-significant-cultural-and-religious-heritage-site",
+    "width": 840,
+    "height": 420,
+    "source": "https://visitulaanbaatar.net/storage/files/Guide%20book%2020211026.pdf#page=15"
+  },
+  {
+    "slug": "narantuul",
+    "group": "city",
+    "kind": "shop",
+    "names": {
+      "zh": "纳兰图勒市场",
+      "en": "Narantuul Market",
+      "ja": "ナラントール市場",
+      "ko": "나란툴 시장",
+      "mn": "Нарантуул зах",
+      "ru": "Рынок Нарантуул"
+    },
+    "stories": {
+      "zh": "市场里可一站比较蒙古袍、靴子和蒙古包配件。沿主通道先看摊位分区，选一类物品比尺寸和材质，再回主入口与同行者会合。",
+      "en": "Compare deels, boots and ger fittings at this large market. Use the main aisle to find the right section, compare sizes and materials, and agree to regroup at the entrance. ",
+      "ja": "デール、靴、ゲルの部品を見比べられる大きな市場です。主通路で売り場を探し、寸法と素材を比べ、入口を集合場所にしましょう。",
+      "ko": "큰 시장에서 델, 장화, 게르 부품을 비교할 수 있습니다. 큰 통로에서 구역을 찾고 크기와 재질을 살핀 뒤 입구에서 일행과 만나세요.",
+      "mn": "Том захад дээл, гутал, гэрийн хэрэгслийг харьцуулж болно. Гол гудамжаар явж хэрэгтэй тасгаа олж, хэмжээ ба материалыг үзээд үүдэндээ уулзаарай.",
+      "ru": "На большом рынке можно сравнить дэли, сапоги и детали юрт. Найдите нужный ряд по главному проходу и договоритесь встретиться у входа."
+    },
+    "mapArea": "Bayanzürkh District, Ulaanbaatar",
+    "duration": {
+      "zh": "60–90 分钟",
+      "en": "60–90 minutes",
+      "ja": "60–90分",
+      "ko": "60–90분",
+      "mn": "60–90 минут",
+      "ru": "60–90 минут"
+    },
+    "photo": "https://commons.wikimedia.org/wiki/File:Narantuul_Market.jpg",
+    "width": 1150,
+    "height": 862,
+    "source": "https://en.wikipedia.org/wiki/Narantuul_Market"
+  },
+  {
+    "slug": "wrestling-palace",
+    "group": "city",
+    "kind": "show",
+    "names": {
+      "zh": "蒙古摔跤宫",
+      "en": "Mongolian Wrestling Palace",
+      "ja": "モンゴル相撲宮殿",
+      "ko": "몽골 씨름 경기장",
+      "mn": "Бөхийн өргөө",
+      "ru": "Дворец монгольской борьбы"
+    },
+    "stories": {
+      "zh": "摔跤宫是市区内辨认蒙古摔跤文化的实体场馆，圆形轮廓与街旁建筑形成对比。有赛事时从看台观察选手入场礼与对阵节奏。",
+      "en": "The Wrestling Palace’s rounded profile stands out on the city street. When a bout is scheduled, watch the wrestlers’ entrance ritual and the pace of the matches from the stands. ",
+      "ja": "モンゴル相撲の会場で、丸い輪郭が通りで目を引きます。試合がある日は客席から選手の入場儀礼と取組の流れを見ましょう。",
+      "ko": "둥근 외형이 거리에서 눈에 띄는 몽골 씨름 경기장입니다. 경기가 있는 날 관중석에서 선수 입장 의식과 대결 흐름을 살펴보세요.",
+      "mn": "Бөхийн өргөөний дугуй хэлбэр гудамжинд ялгарна. Барилдаантай өдөр үзэгчийн суудлаас бөхчүүдийн дэвээ, барилдааны өрнөлийг ажиглаарай.",
+      "ru": "Круглый силуэт дворца борьбы выделяется на улице. В день соревнований с трибун хорошо видны ритуал выхода борцов и ход схваток."
+    },
+    "mapArea": "Peace Avenue, Bayanzürkh District, Ulaanbaatar",
+    "duration": {
+      "zh": "15–25 分钟",
+      "en": "15–25 minutes",
+      "ja": "15–25分",
+      "ko": "15–25분",
+      "mn": "15–25 минут",
+      "ru": "15–25 минут"
+    },
+    "photo": "https://www.bataar.mn/a/80545",
+    "width": 900,
+    "height": 486,
+    "source": "https://tourism.ub.gov.mn/wp-content/uploads/Ulaanbaatar-english-2025-hewleh_compressed.pdf#page=85"
+  },
+  {
+    "slug": "city-museum",
+    "group": "city",
+    "kind": "museum",
+    "names": {
+      "zh": "乌兰巴托城市博物馆",
+      "en": "Ulaanbaatar City Museum",
+      "ja": "ウランバートル市立博物館",
+      "ko": "울란바토르 시립박물관",
+      "mn": "Улаанбаатар хотын музей",
+      "ru": "Музей города Улан-Батора"
+    },
+    "stories": {
+      "zh": "城市博物馆用照片、地图与建筑本身讲述乌兰巴托的变化。先看老城图，再对照街道照片寻找仍能在市区认出的路口和建筑。",
+      "en": "The museum tells Ulaanbaatar’s story through maps, photographs and the historic house itself. Start with an old city plan and match street photographs to junctions and buildings still recognisable today. ",
+      "ja": "古い屋敷、地図、写真を通じて首都の変化が分かります。昔の市街図を先に見て、写真の交差点や建物を今の街と照らし合わせましょう。",
+      "ko": "옛 건물과 지도, 사진을 통해 울란바토르의 변화를 읽습니다. 오래된 지도를 먼저 보고 거리 사진 속 교차로와 건물을 오늘날 도심과 대조하세요.",
+      "mn": "Хотын өөрчлөлтийг газрын зураг, гэрэл зураг, түүхэн байшингаар өгүүлнэ. Хуучин төлөвлөгөөг хараад зурагт буй уулзвар, барилгыг өнөөгийн хоттой тулгаарай.",
+      "ru": "Карты, снимки и сам исторический дом рассказывают о переменах Улан-Батора. Начните со старого плана и найдите на фотографиях знакомые перекрёстки и здания."
+    },
+    "mapArea": "Peace Avenue, Bayanzürkh District, Ulaanbaatar",
+    "duration": {
+      "zh": "35–60 分钟",
+      "en": "35–60 minutes",
+      "ja": "35–60分",
+      "ko": "35–60분",
+      "mn": "35–60 минут",
+      "ru": "35–60 минут"
+    },
+    "photo": "https://commons.wikimedia.org/wiki/File:Ulaanbaatar_City_Museum.jpg",
+    "width": 1150,
+    "height": 863,
+    "source": "https://visitulaanbaatar.net/p/150"
+  },
+  {
+    "slug": "international-intellectual-museum",
+    "group": "city",
+    "kind": "museum",
+    "names": {
+      "zh": "国际智力博物馆",
+      "en": "International Intellectual Museum",
+      "ja": "国際知恵博物館",
+      "ko": "국제 지능박물관",
+      "mn": "Олон улсын оюун ухааны музей",
+      "ru": "Международный музей интеллектуальных игр"
+    },
+    "stories": {
+      "zh": "这里的木制解谜玩具与机关套件适合停下看结构。先观察拼接后的形状，获准后再试拆装展具，留心卡榫次序。",
+      "en": "Wooden puzzles and interlocking pieces reward slow inspection. Look at the assembled shape first, then try a demonstration piece with permission and watch the order in which the joints release. ",
+      "ja": "木製パズルや組み木の仕組みをじっくり見られます。完成形を見てから、許可された体験品を手に取り、部品が外れる順を追いましょう。",
+      "ko": "나무 퍼즐과 맞물림 장난감의 구조를 천천히 볼 수 있습니다. 완성 모양을 먼저 보고 허락된 체험품에서 결합부가 풀리는 순서를 살펴보세요.",
+      "mn": "Модон эвлүүлдэг тоглоом, углуургыг тайван ажиглаарай. Эхлээд угсарсан дүрсийг хараад зөвшөөрсөн загварын хэсгүүд ямар дарааллаар салдгийг туршаарай.",
+      "ru": "Деревянные головоломки интересны устройством соединений. Сначала осмотрите собранную форму, а затем с разрешения попробуйте демонстрационный образец и проследите порядок разборки."
+    },
+    "mapArea": "Bayanzürkh District, Ulaanbaatar",
+    "duration": {
+      "zh": "45–75 分钟",
+      "en": "45–75 minutes",
+      "ja": "45–75分",
+      "ko": "45–75분",
+      "mn": "45–75 минут",
+      "ru": "45–75 минут"
+    },
+    "photo": "https://commons.wikimedia.org/wiki/File:International_Intellectual_Museum.jpg",
+    "width": 1150,
+    "height": 863,
+    "source": "https://en.wikipedia.org/wiki/International_Intellectual_Museum"
+  },
+  {
+    "slug": "national-amusement-park",
+    "group": "city",
+    "kind": "public",
+    "names": {
+      "zh": "乌兰巴托国家游乐园",
+      "en": "National Amusement Park",
+      "ja": "国立遊園地",
+      "ko": "울란바토르 국립 놀이공원",
+      "mn": "Үндэсний соёл амралтын хүрээлэн",
+      "ru": "Национальный парк аттракционов"
+    },
+    "stories": {
+      "zh": "这处市区游乐园适合从博物馆行程切换到户外散步。入园先看当天开放的设施与收费方式，再从步道选一个能同时拍到摩天轮与园景的位置。",
+      "en": "This city amusement park is a change of pace after the museums. Check which rides are operating and how they are priced, then look for a path with both the Ferris wheel and park in view. ",
+      "ja": "博物館巡りの合間に屋外で過ごせる遊園地です。当日の運行遊具と料金を見てから、観覧車と園内を一緒に撮れる通路を探しましょう。",
+      "ko": "박물관 관람 사이에 야외에서 시간을 보낼 수 있는 놀이공원입니다. 당일 운행 기구와 요금을 살핀 뒤 대관람차와 공원을 함께 담을 수 있는 길을 찾아보세요.",
+      "mn": "Музей үзсэний дараа гадаа амрахад тохирох хотын парк. Тухайн өдөр ажиллах тоглоом, үнийг хараад парк, алсыг харагч хоёрыг хамтад нь авах зам сонгоорой.",
+      "ru": "Городской парк аттракционов подходит для прогулки между музеями. Узнайте, какие аттракционы работают и сколько стоят, затем найдите ракурс с колесом обозрения и парком."
+    },
+    "mapArea": "Olympic Street, Ulaanbaatar",
+    "duration": {
+      "zh": "60–120 分钟",
+      "en": "60–120 minutes",
+      "ja": "60–120分",
+      "ko": "60–120분",
+      "mn": "60–120 минут",
+      "ru": "60–120 минут"
+    },
+    "photo": "https://www.tourbyspot.com/spots/childrens-rides-national-amusement-park-ulaanbaatar-mongolia",
+    "width": 800,
+    "height": 600,
+    "source": "https://tourism.ub.gov.mn/wp-content/uploads/720x500_2024-last-1.pdf#page=1"
+  }
+]

@@ -1,4 +1,6 @@
 ---
+import NearbyAttractions from '../../components/NearbyAttractions.astro';
+import type { NearbyLanguage } from '../../data/nearby';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import SectionNav from '../../components/SectionNav.astro';
@@ -67,4 +69,5 @@ const faqLd = (() => {
   <Gallery />
   <FeaturedQuotes />
   <Reviews />
+  <NearbyAttractions lang={Astro.params.lang as NearbyLanguage} />
 </BaseLayout>

@@ -1,0 +1,95 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import NearbyAttractions from '../../../components/NearbyAttractions.astro';
+import { languagesList } from '../../../i18n/ui';
+import { attractionGroups, attractionPath, guideUrl, localAttraction, mapFor, nearbyPlaces, visitKinds, type NearbyLanguage } from '../../../data/nearby';
+import { nearbyUi } from '../../../data/nearby-ui';
+
+export function getStaticPaths() {
+  return languagesList.flatMap((lang) => nearbyPlaces.map((place) => ({
+    params: { lang, slug: place.slug },
+    props: { place },
+  })));
+}
+
+const lang = Astro.params.lang as NearbyLanguage;
+const { place } = Astro.props as { place: (typeof nearbyPlaces)[number] };
+const ui = nearbyUi[lang];
+const title = place.names[lang];
+const story = place.stories[lang];
+const group = attractionGroups.indexOf(place.group);
+const kind = visitKinds.indexOf(place.kind);
+const path = attractionPath(place.slug);
+const url = new URL(localAttraction(lang, place.slug), Astro.site).href;
+const imagePath = place.photo ? `/gallery/nearby/${place.slug}.webp` : undefined;
+const image = imagePath && new URL(imagePath, Astro.site).href;
+const map = mapFor(place.names.mn, place.mapArea);
+const suggestedTime = place.duration[lang];
+const hours = place.hours?.[lang] ?? ui.access;
+const admission = place.fee?.[lang] ?? ui.cost[kind];
+const transport = place.transport?.[lang] ?? ui.travel[group];
+const source = place.source ?? (place.page ? `${guideUrl}#page=${place.page}` : guideUrl);
+const facts = [
+  [ui.local, place.names.mn],
+  [ui.area, place.area?.[lang] ?? ui.areas[group]],
+  [ui.time, suggestedTime],
+];
+const steps = place.route?.[lang] ?? [ui.steps[0], story, ui.steps[2]];
+const answers = [transport, place.tip?.[lang] ?? ui.guidance[kind], admission, steps[1], ui.stay[group]];
+const faqs = ui.questions.map((question, index) => ({ question, answer: answers[index] }));
+const placeLd = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  name: title,
+  alternateName: place.names.mn,
+  description: story,
+  inLanguage: lang,
+  url,
+  image,
+  hasMap: map,
+  address: { '@type': 'PostalAddress', addressLocality: place.mapArea, addressCountry: 'MN' },
+};
+---
+<BaseLayout title={`${title} | ${ui.nearby}`} description={story} path={path} place={{ name: title, image }}>
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(placeLd)}></script>
+  <article class="max-w-4xl mx-auto px-4 py-10 space-y-9 leading-relaxed" style="color:var(--text-primary)">
+    <header class="space-y-4">
+      <p><a class="underline" href={`/${lang}#nearby`}>{ui.nearby}</a> · {ui.groups[group]}</p>
+      <h1 class="font-display text-4xl font-bold">{title}</h1>
+      <p class="text-lg">{story}</p>
+      <p class="flex flex-wrap gap-x-5 gap-y-2">
+        <a class="underline underline-offset-4" href={map}>{ui.map}</a>
+        {place.hours && <a class="underline underline-offset-4" href="#hours">{ui.hours}</a>}
+      </p>
+      {imagePath && <figure><img src={imagePath} alt={title} width={place.width} height={place.height} decoding="async" class="w-full h-auto rounded-xl" /><figcaption class="mt-2 text-sm">{title} · <a class="underline" href={place.photo}>{ui.sources}</a></figcaption></figure>}
+    </header>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{ui.management}</h2>
+      {place.manager && <p>{place.manager[lang]}</p>}
+      <a class="underline" href={place.managerSource ?? source}>{ui.sources}</a>
+      {place.managerSource && <p><a class="underline" href={source}>{ui.sources}</a></p>}
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{ui.plan}</h2>
+      <p>{place.tip?.[lang] ?? ui.guidance[kind]} {ui.time} · {suggestedTime}</p>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{ui.facts}</h2>
+      <dl class="divide-y rounded-xl border px-4" style="border-color:var(--border-color);background:var(--card-bg)">
+        {facts.map(([key, value], index) => <div class="grid gap-1 py-3 sm:grid-cols-[1fr_2fr]"><dt class="font-medium">{key}</dt><dd lang={index === 0 ? 'mn' : undefined}>{value}</dd></div>)}
+      </dl>
+    </section>
+    <section id="hours" class="space-y-3 scroll-mt-24"><h2 class="text-2xl font-semibold">{ui.hours}</h2><p>{hours}</p></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.admission}</h2><p>{admission}</p></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.transport}</h2><p>{transport}</p></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.route}</h2><ol class="list-decimal pl-6 space-y-2">{steps.map((step) => <li>{step}</li>)}</ol></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.photo}</h2><p>{place.photoTip?.[lang] ?? ui.courtesy[kind]}</p></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.lodging}</h2><p>{ui.stay[group]}</p></section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.reviews}</h2><a class="underline" href={map}>{ui.map}</a></section>
+    <section class="space-y-4"><h2 class="text-2xl font-semibold">{ui.faq}</h2>
+      {faqs.map(({ question, answer }) => <div><h3 class="font-semibold">{question}</h3><p>{answer}</p></div>)}
+    </section>
+    <section class="space-y-3"><h2 class="text-2xl font-semibold">{ui.mapTitle}</h2><p><span lang="mn">{place.names.mn}</span> · {place.area?.[lang] ?? ui.areas[group]}</p><a class="underline" href={map}>{ui.map}</a></section>
+  </article>
+  <NearbyAttractions lang={lang} current={place.slug} />
+</BaseLayout>

@@ -1,0 +1,33 @@
+---
+import { attractionGroups, localAttraction, nearbyPlaces, type NearbyLanguage } from '../data/nearby';
+import { nearbyUi } from '../data/nearby-ui';
+
+interface Props {
+  lang: NearbyLanguage;
+  current?: string;
+}
+const { lang, current } = Astro.props;
+const ui = nearbyUi[lang];
+const currentGroup = nearbyPlaces.find((place) => place.slug === current)?.group ?? 'east';
+const groups = current ? [currentGroup] : attractionGroups;
+---
+<section id={current ? 'related-attractions' : 'nearby'} class="max-w-6xl mx-auto px-4 py-10 space-y-5 scroll-mt-28" style="color:var(--text-primary)">
+  <h2 class="font-display text-2xl font-semibold">{current ? ui.related : ui.nearby}</h2>
+  {!current && <p>{ui.intro}</p>}
+  <div class:list={['grid gap-6', !current && 'md:grid-cols-3']}>
+    {groups.map((group) => (
+      <div class="rounded-xl border p-4" style="border-color:var(--border-color);background:var(--card-bg)">
+        <h3 class="font-semibold text-lg mb-2">{ui.groups[attractionGroups.indexOf(group)]}</h3>
+        <ul class="space-y-2">
+          {group === 'east' && current !== 'tonyukuk' &&
+            <li><a class="underline underline-offset-4" href={localAttraction(lang, 'tonyukuk')}>{ui.tonyukuk}</a></li>
+          }
+          {nearbyPlaces.filter((place) => place.group === group && place.slug !== current).map((place) => (
+            <li><a class="underline underline-offset-4" href={localAttraction(lang, place.slug)}>{place.names[lang]}</a></li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </div>
+  {current && <a class="underline underline-offset-4" href={`/${lang}#nearby`}>{ui.nearby}</a>}
+</section>

@@ -1,4 +1,7 @@
 ---
+import NearbyAttractions from '../../../components/NearbyAttractions.astro';
+import { mapFor } from '../../../data/nearby';
+import { nearbyUi } from '../../../data/nearby-ui';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { languagesList } from '../../../i18n/ui';
 import content from '../../../data/tonyukuk.json';
@@ -8,6 +11,29 @@ export function getStaticPaths() {
 }
 const lang = Astro.params.lang as keyof typeof content;
 const page = content[lang];
+const ui = nearbyUi[lang];
+const localName = 'Тоньюкукийн бичээс';
+const map = mapFor(localName, 'Erdene, Töv');
+const area = {
+  zh: '中央省额尔德尼苏木', en: 'Erdene soum, Töv', ja: 'トゥブ県エルデネ郡',
+  ko: '투브주 에르데네 솜', mn: 'Төв аймаг, Эрдэнэ сум', ru: 'Сомон Эрдэнэ, аймак Тув',
+}[lang];
+const accessByCar = {
+  zh: '从雕像出发可安排包车往返。把下方的遗址定位发给司机，驶离主路前查看当天通行公告。',
+  en: 'Arrange a return ride from the statue. Give your driver the site location below and check the day’s access notices before leaving the main road.',
+  ja: '騎馬像から往復の車を手配し、下の遺跡位置を運転手に伝えてください。幹線道路を離れる前に当日の通行案内を確認しましょう。',
+  ko: '기마상에서 왕복 차량을 정하고 아래의 유적 위치를 기사에게 보내세요. 큰길을 벗어나기 전에 당일 통행 안내를 확인하세요.',
+  mn: 'Морьт хөшөөнөөс хоёр талын унаа тохирч, доорх дурсгалын байршлыг жолоочдоо өгнө. Гол замаас салахын өмнө тухайн өдрийн замын мэдээг шалгаарай.',
+  ru: 'Договоритесь о поездке от статуи в обе стороны. Передайте водителю точку памятника и до съезда с основной дороги проверьте сообщения о проезде.',
+}[lang];
+const heritageListing = {
+  zh: '蒙古国家文化遗产中心收录了这处碑刻遗址。到访前可同时查阅文化遗产条目和纳来哈区发布的遗址位置。',
+  en: 'The National Center for Cultural Heritage lists the inscription site. Its record and the location information published by Nalaikh District are linked below.',
+  ja: 'モンゴルの国立文化遺産センターが碑文遺跡を登録しています。下の文化遺産記録とナライフ地区が公開した位置情報を参照できます。',
+  ko: '몽골 국립문화유산센터가 비문 유적을 목록에 올렸습니다. 아래에서 문화유산 기록과 날라이흐구가 공개한 위치를 확인할 수 있습니다.',
+  mn: 'Соёлын өвийн үндэсний төв бичээсийн дурсгалыг бүртгэсэн. Доороос бүртгэл болон Налайх дүүргийн нийтэлсэн байршлыг харна уу.',
+  ru: 'Национальный центр культурного наследия включил памятник в реестр. Ниже размещены запись реестра и сведения о местоположении от района Налайх.',
+}[lang];
 const path = '/attractions/tonyukuk';
 const url = `https://giantkhanstatue.com/${lang}${path}/`;
 const image = 'https://giantkhanstatue.com/gallery/tonyukuk-2015.jpg';
@@ -19,7 +45,7 @@ const labels = {
   mn: ['2015 оны дурсгалын зураг; одоогийн нэвтрэх болон замын нөхцөлийг батлахгүй.', 'Дурсгалын албан ёсны байршил', 'Морьт хөшөө рүү буцах', 'Эх сурвалж'],
   ru: ['Памятник в 2015 году; снимок не подтверждает нынешний доступ или состояние дороги.', 'Официальное местоположение памятника', 'К статуе Чингисхана', 'Источники'],
 }[lang];
-const placeLd = {'@context':'https://schema.org','@type':'TouristAttraction',name:page.title,description:page.intro,url,image};
+const placeLd = {'@context':'https://schema.org','@type':'TouristAttraction',name:page.title,description:page.intro,url,image,hasMap:map,address:{"@type":"PostalAddress",addressLocality:"Erdene, Töv",addressCountry:"MN"}};
 const faqLd = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:page.faqs.map(({q,a})=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
 // Draft contains a single reviewed link; do not interpolate arbitrary HTML.
 const geoLink = 'https://nad.ub.gov.mn/n/825';
@@ -45,9 +71,24 @@ const planParts = page.plan.split(/\[([^\]]+)\]\(https:\/\/nad\.ub\.gov\.mn\/n\/
       <img src="/gallery/tonyukuk-2015.jpg" alt={labels[0]} width="5472" height="3648" loading="eager" class="w-full rounded-xl" />
       <figcaption class="text-sm mt-2">{labels[0]} <a class="underline" href="https://commons.wikimedia.org/wiki/File:Bilge_Tonyukuk_-_Orkhon_Inscriptions.jpeg">Vezirtonyukuk / Wikimedia Commons</a> · <a class="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
     </figure>
+    <section class="space-y-4">
+      <h2 class="text-2xl font-semibold">{ui.management}</h2>
+      <p>{heritageListing}</p>
+      <a class="underline" href="https://ncch.gov.mn/Immovable/28">{ui.sources}</a>
+    </section>
+    <section class="space-y-4">
+      <h2 class="text-2xl font-semibold">{ui.facts}</h2>
+      <dl class="divide-y rounded-xl border px-4" style="border-color:var(--border-color);background:var(--card-bg)">
+        <div class="grid gap-1 py-3 sm:grid-cols-[1fr_2fr]"><dt>{ui.local}</dt><dd lang="mn">{localName}</dd></div>
+        <div class="grid gap-1 py-3 sm:grid-cols-[1fr_2fr]"><dt>{ui.area}</dt><dd>{area}</dd></div>
+      </dl>
+    </section>
+    <section class="space-y-4"><h2 class="text-2xl font-semibold">{ui.transport}</h2><p>{accessByCar}</p></section>
+    <section class="space-y-4"><h2 class="text-2xl font-semibold">{ui.reviews}</h2><a class="underline" href={map}>{ui.map}</a></section>
     <section class="space-y-4"><h2 class="text-2xl font-semibold">{page.viewHeading}</h2><p class="leading-relaxed">{page.view}</p></section>
     <section class="space-y-4"><h2 class="text-2xl font-semibold">{page.planHeading}</h2><p class="leading-relaxed">{planParts[0]}<a class="underline" href={geoLink}>{planParts[1]}</a>{planParts[2]}</p><p>{locationNotes}</p><a class="underline" href={officialLocation}>{labels[1]}</a> · <a class="underline" href="https://ncch.gov.mn/Immovable/28">National Center for Cultural Heritage</a></section>
     <section class="space-y-5"><h2 class="text-2xl font-semibold">{page.faqHeading}</h2>{page.faqs.map(({q,a})=><div><h3 class="font-semibold">{q}</h3><p>{a}</p></div>)}</section>
     <section><h2 class="text-2xl font-semibold">{labels[3]}</h2><ul style="list-style-type:disc;padding-left:1.5rem"><li><a class="underline" href={geoLink}>Nalaikh District</a></li><li><a class="underline" href="https://www.turkicatlas.org/sources/tonyukuk-inscription/">Turkic Atlas</a></li><li><a class="underline" href="https://tika.gov.tr/en/detail-the_inscriptions_that_shed_light_on_turkish_history_will_be_preserved_in_a_museum_building_in_mongolia/">TİKA (2022)</a></li></ul></section>
   </article>
+  <NearbyAttractions lang={lang} current="tonyukuk" />
 </BaseLayout>
