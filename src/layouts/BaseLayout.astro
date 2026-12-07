@@ -18,6 +18,9 @@ const { title, description, path = '', noindex = false, place } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
 const alts = noindex ? {} : buildAlternates(path);
+if (path === '/attractions/tonyukuk') {
+  for (const lang of Object.keys(alts)) alts[lang] += '/';
+}
 const canonical = noindex ? Astro.url.href : (alts[lang] ?? alts.xDefault);
 const { messages } = getI18n(Astro.url);
 const attractionName = messages.header?.siteName ?? messages.footer?.siteName ?? messages.meta.title;

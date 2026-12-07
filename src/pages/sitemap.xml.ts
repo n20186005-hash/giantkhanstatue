@@ -19,15 +19,16 @@ export const GET: APIRoute = () => {
 
   for (const route of routes) {
     const isHome = route === '';
-    const loc = isHome ? `${site}/zh` : `${site}/zh${route}`;
+    const routeSuffix = route === '/attractions/tonyukuk' ? '/' : '';
+    const loc = isHome ? `${site}/zh` : `${site}/zh${route}${routeSuffix}`;
     const priority = isHome ? '1.0' : '0.4';
-    const xDefault = route === '/attractions/tonyukuk' ? `${site}/${defaultLang}${route}` : loc;
+    const xDefault = route === '/attractions/tonyukuk' ? `${site}/${defaultLang}${route}${routeSuffix}` : loc;
 
     xml += `  <url>
     <loc>${escapeUrl(loc)}</loc>
 `;
     for (const lang of langs) {
-      const href = isHome ? `${site}/${lang}` : `${site}/${lang}${route}`;
+      const href = isHome ? `${site}/${lang}` : `${site}/${lang}${route}${routeSuffix}`;
       xml += `    <xhtml:link rel="alternate" hreflang="${lang}" href="${escapeUrl(href)}" />
 `;
     }

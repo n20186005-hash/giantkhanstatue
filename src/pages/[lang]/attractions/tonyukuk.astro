@@ -9,7 +9,7 @@ export function getStaticPaths() {
 const lang = Astro.params.lang as keyof typeof content;
 const page = content[lang];
 const path = '/attractions/tonyukuk';
-const url = `https://giantkhanstatue.com/${lang}${path}`;
+const url = `https://giantkhanstatue.com/${lang}${path}/`;
 const image = 'https://giantkhanstatue.com/gallery/tonyukuk-2015.jpg';
 const labels = {
   zh: ['2015年遗址照片，非当前开放或道路状况的证明。', '官方遗址位置', '返回成吉思汗雕像', '资料来源'],
