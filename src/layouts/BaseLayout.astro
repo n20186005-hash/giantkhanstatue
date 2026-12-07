@@ -11,9 +11,10 @@ interface Props {
   description: string;
   path?: string;
   noindex?: boolean;
+  place?: { name: string; image: string; };
 }
 
-const { title, description, path = '', noindex = false } = Astro.props;
+const { title, description, path = '', noindex = false, place } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
 const alts = noindex ? {} : buildAlternates(path);
@@ -133,11 +134,13 @@ const jsonLd = {
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={ogLocale[lang] ?? lang} />
+    {place ? <meta property="og:image" content={place.image} /> : <>
     <meta property="og:image" content="https://giantkhanstatue.com/gallery/chinggis-khaan-statue-complex-1.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    </>}
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://giantkhanstatue.com/gallery/chinggis-khaan-statue-complex-1.jpg" />
+    <meta name="twitter:image" content={place?.image ?? "https://giantkhanstatue.com/gallery/chinggis-khaan-statue-complex-1.jpg"} />
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
@@ -151,7 +154,7 @@ const jsonLd = {
     <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXX" />
     <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
 
-    {!noindex && (
+    {!noindex && !place && (
       <>
         <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>
         <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>

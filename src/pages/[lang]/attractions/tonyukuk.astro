@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { languagesList } from '../../../i18n/ui';
+import content from '../../../data/tonyukuk.json';
+
+export function getStaticPaths() {
+  return languagesList.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as keyof typeof content;
+const page = content[lang];
+const path = '/attractions/tonyukuk';
+const url = `https://giantkhanstatue.com/${lang}${path}`;
+const image = 'https://giantkhanstatue.com/gallery/tonyukuk-2015.jpg';
+const labels = {
+  zh: ['2015年遗址照片，非当前开放或道路状况的证明。', '官方遗址位置', '返回成吉思汗雕像', '资料来源'],
+  en: ['The site in 2015; this image does not establish current access or road conditions.', 'Official site location', 'Back to the Chinggis Khaan Statue', 'Sources'],
+  ja: ['2015年の遺跡。現在の公開や道路状況を示すものではありません。', '遺跡の公式位置', '騎馬像に戻る', '出典'],
+  ko: ['2015년 유적 사진. 현재 개방이나 도로 상황을 보여주지는 않습니다.', '공식 유적 위치', '기마상으로 돌아가기', '자료 출처'],
+  mn: ['2015 оны дурсгалын зураг; одоогийн нэвтрэх болон замын нөхцөлийг батлахгүй.', 'Дурсгалын албан ёсны байршил', 'Морьт хөшөө рүү буцах', 'Эх сурвалж'],
+  ru: ['Памятник в 2015 году; снимок не подтверждает нынешний доступ или состояние дороги.', 'Официальное местоположение памятника', 'К статуе Чингисхана', 'Источники'],
+}[lang];
+const placeLd = {'@context':'https://schema.org','@type':'TouristAttraction',name:page.title,description:page.intro,url,image};
+const faqLd = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:page.faqs.map(({q,a})=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
+// Draft contains a single reviewed link; do not interpolate arbitrary HTML.
+const geoLink = 'https://nad.ub.gov.mn/n/825';
+const locationNotes = {
+  zh: '遗址位于中央省 Erdene 苏木。此位置标注并非已确认的入口，出发前请核对通行条件。',
+  en: 'The site is in Erdene soum, Töv province. This location marker is not a confirmed entrance; check access before setting out.',
+  ja: '遺跡はトゥブ県エルデネ郡にあります。この位置表示は確認済みの入口ではありません。出発前にアクセスを確認してください。',
+  ko: '유적은 토브주 에르덴 솜에 있습니다. 이 위치 표시는 확인된 입구가 아니므로 출발 전에 출입 조건을 확인하세요.',
+  mn: 'Дурсгал Төв аймгийн Эрдэнэ суманд оршино. Энэ байршлын тэмдэг нь баталгаажсан орц биш тул явахаасаа өмнө нэвтрэх нөхцөлийг лавлаарай.',
+  ru: 'Памятник находится в сомоне Эрдэнэ аймака Тув. Эта отметка не является подтверждённым входом; перед поездкой уточните условия доступа.',
+}[lang];
+const officialLocation = 'https://what3words.com/ачит.алзахгүй.алхав';
+const planParts = page.plan.split(/\[([^\]]+)\]\(https:\/\/nad\.ub\.gov\.mn\/n\/825\)/);
+---
+<BaseLayout title={page.title} description={page.intro} path={path} place={{name:page.title,image}}>
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(placeLd)}></script>
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(faqLd)}></script>
+  <article class="max-w-4xl mx-auto px-4 space-y-10" style="color:var(--text-primary);padding-block:3rem">
+    <p><a href={`/${lang}`} class="underline">{labels[2]}</a></p>
+    <h1 class="font-display text-4xl font-bold">{page.title}</h1>
+    <p class="text-lg leading-relaxed">{page.intro}</p>
+    <figure>
+      <img src="/gallery/tonyukuk-2015.jpg" alt={labels[0]} width="5472" height="3648" loading="eager" class="w-full rounded-xl" />
+      <figcaption class="text-sm mt-2">{labels[0]} <a class="underline" href="https://commons.wikimedia.org/wiki/File:Bilge_Tonyukuk_-_Orkhon_Inscriptions.jpeg">Vezirtonyukuk / Wikimedia Commons</a> · <a class="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+    </figure>
+    <section class="space-y-4"><h2 class="text-2xl font-semibold">{page.viewHeading}</h2><p class="leading-relaxed">{page.view}</p></section>
+    <section class="space-y-4"><h2 class="text-2xl font-semibold">{page.planHeading}</h2><p class="leading-relaxed">{planParts[0]}<a class="underline" href={geoLink}>{planParts[1]}</a>{planParts[2]}</p><p>{locationNotes}</p><a class="underline" href={officialLocation}>{labels[1]}</a> · <a class="underline" href="https://ncch.gov.mn/Immovable/28">National Center for Cultural Heritage</a></section>
+    <section class="space-y-5"><h2 class="text-2xl font-semibold">{page.faqHeading}</h2>{page.faqs.map(({q,a})=><div><h3 class="font-semibold">{q}</h3><p>{a}</p></div>)}</section>
+    <section><h2 class="text-2xl font-semibold">{labels[3]}</h2><ul style="list-style-type:disc;padding-left:1.5rem"><li><a class="underline" href={geoLink}>Nalaikh District</a></li><li><a class="underline" href="https://www.turkicatlas.org/sources/tonyukuk-inscription/">Turkic Atlas</a></li><li><a class="underline" href="https://tika.gov.tr/en/detail-the_inscriptions_that_shed_light_on_turkish_history_will_be_preserved_in_a_museum_building_in_mongolia/">TİKA (2022)</a></li></ul></section>
+  </article>
+</BaseLayout>

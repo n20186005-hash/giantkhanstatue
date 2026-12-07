@@ -1,11 +1,11 @@
 import type { APIRoute } from 'astro';
-import { languagesList } from '../i18n/ui';
+import { defaultLang, languagesList } from '../i18n/ui';
 
 const site = 'https://giantkhanstatue.com';
 const langs = languagesList; // ['zh', 'en', 'ja', 'ko', 'mn', 'ru']
 // Each entry maps to the per-language route set. '' = the main attraction page.
 // Policy/cookie pages are noindex and excluded from the sitemap.
-const routes = [''];
+const routes = ['', '/attractions/tonyukuk'];
 
 function escapeUrl(url: string): string {
   return url.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -21,6 +21,7 @@ export const GET: APIRoute = () => {
     const isHome = route === '';
     const loc = isHome ? `${site}/zh` : `${site}/zh${route}`;
     const priority = isHome ? '1.0' : '0.4';
+    const xDefault = route === '/attractions/tonyukuk' ? `${site}/${defaultLang}${route}` : loc;
 
     xml += `  <url>
     <loc>${escapeUrl(loc)}</loc>
@@ -30,7 +31,7 @@ export const GET: APIRoute = () => {
       xml += `    <xhtml:link rel="alternate" hreflang="${lang}" href="${escapeUrl(href)}" />
 `;
     }
-    xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeUrl(loc)}" />
+    xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeUrl(xDefault)}" />
 `;
     xml += `    <changefreq>weekly</changefreq>
     <priority>${priority}</priority>
